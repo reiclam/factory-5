@@ -1,0 +1,16 @@
+# AI筆耕・代筆の相談室
+
+> AI筆耕・代筆の相談室は、招待状の宛名書きや賞状の筆耕、手紙の代筆を頼みたい人のために、その総額を枚数と範囲から計算する専門メディアです。自分で書ける範囲がある人には、その線引きも正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/hikkou-daiko/
+- https://reiclam.github.io/factory-5/hikkou-daiko/tool/
+- https://reiclam.github.io/factory-5/hikkou-daiko/guide1/
+- https://reiclam.github.io/factory-5/hikkou-daiko/guide2/
+- https://reiclam.github.io/factory-5/hikkou-daiko/plans/
+- https://reiclam.github.io/factory-5/hikkou-daiko/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

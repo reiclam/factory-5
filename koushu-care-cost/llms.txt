@@ -1,0 +1,16 @@
+# AI口臭ケアの相談室
+
+> AI口臭ケアの相談室は、自分の口臭が気になる人のために、市販の口臭ケア用品にかかる費用と、歯科で確認すべき境目を整理する専門メディアです。電動歯ブラシなど清掃道具の案内とは別に、においへのケアだけに絞り、舌ケアやマウスウォッシュ、タブレット等の年間総額と、虫歯や歯周病など原因側の確認が必要な場合の線引きを数字と一緒に示します。気になりすぎへの配慮も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/koushu-care-cost/
+- https://reiclam.github.io/factory-5/koushu-care-cost/tool/
+- https://reiclam.github.io/factory-5/koushu-care-cost/guide1/
+- https://reiclam.github.io/factory-5/koushu-care-cost/guide2/
+- https://reiclam.github.io/factory-5/koushu-care-cost/plans/
+- https://reiclam.github.io/factory-5/koushu-care-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

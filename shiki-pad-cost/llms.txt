@@ -1,0 +1,16 @@
+# AI敷きパッドの相談室
+
+> AI敷きパッドの相談室は、寝苦しさや寒さで敷きパッドの買い替えを考える人のために、季節ごとの寝具の費用と買い替えの目安を整理する専門メディアです。マットレスや布団そのものの買い替えの案内とは別に、表面に敷くパッドだけに絞り、冷感素材と保温素材の使い分け、家族分の総額、へたるまでの年数を含めた数字を示します。効果の感じ方には個人差がある前提で、買いすぎない順番も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shiki-pad-cost/
+- https://reiclam.github.io/factory-5/shiki-pad-cost/tool/
+- https://reiclam.github.io/factory-5/shiki-pad-cost/guide1/
+- https://reiclam.github.io/factory-5/shiki-pad-cost/guide2/
+- https://reiclam.github.io/factory-5/shiki-pad-cost/plans/
+- https://reiclam.github.io/factory-5/shiki-pad-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

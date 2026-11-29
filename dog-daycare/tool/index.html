@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>犬のデイケア月額総額計算｜AI犬のデイケア相談室</title><meta name="description" content="通う頻度に近いボタンを押すと、月額の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><link rel="canonical" href="https://reiclam.github.io/factory-5/dog-daycare/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI犬のデイケア相談室"><meta property="og:title" content="犬のデイケア月額総額計算｜AI犬のデイケア相談室"><meta property="og:description" content="通う頻度に近いボタンを押すと、月額の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><meta property="og:url" content="https://reiclam.github.io/factory-5/dog-daycare/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI犬のデイケア相談室", "url": "https://reiclam.github.io/factory-5/dog-daycare/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'dog-daycare'});
+function helped(a,e){try{var p={site:'dog-daycare',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'dog-daycare'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI犬のデイケア相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">見学チェック</a><a href="../guide2/index.html">月額の読み方</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>犬のデイケア月額総額計算</h1>
+<p>通う頻度に近いボタンを押すと、月額の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。</p>
+<div class="answer"><div>まず答え（週1回通うの場合）</div><div class="big" id="total">総額の目安 17,600円</div><div id="detail">デイケア週1回（月4回の回数券） 17,600円</div><div id="snote" style="margin-top:8px">社会化と運動が目的の構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="w1" data-note="社会化と運動が目的の構成です。">週1回通う</button><button class="scn" data-tags="w2" data-note="送迎まで含めた共働き家庭の構成です。">週2回通う</button><button class="scn" data-tags="w3" data-note="個別対応まで含めた、留守番対策を厚くする構成です。">週3回通う</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>デイケア週1回（月4回の回数券）</td><td>17,600円</td><td>社会化と運動を目的にした月4回分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>デイケア追加分（週2回目以降の月分）</td><td>15,200円</td><td>回数を増やす場合の追加の月分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>デイケア追加分（週3回目の月分）</td><td>15,200円</td><td>平日の留守番対策を厚くする追加分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>送迎サービス（月分）</td><td>8,800円</td><td>朝夕の送迎を頼む場合の月分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>個別対応オプション（月分）</td><td>6,500円</td><td>個別散歩などの追加対応の月分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "デイケア週1回（月4回の回数券）", "price": 17600, "tags": ["w1", "w2", "w3"]}, {"name": "デイケア追加分（週2回目以降の月分）", "price": 15200, "tags": ["w2", "w3"]}, {"name": "デイケア追加分（週3回目の月分）", "price": 15200, "tags": ["w3"]}, {"name": "送迎サービス（月分）", "price": 8800, "tags": ["w2", "w3"]}, {"name": "個別対応オプション（月分）", "price": 6500, "tags": ["w3"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI犬のデイケア相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

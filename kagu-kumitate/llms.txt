@@ -1,0 +1,16 @@
+# AI家具組み立て代行の相談室
+
+> AI家具組み立て代行の相談室は、通販で買った家具の組み立てに半日を取られている人のために、組み立て代行サービスの総額を点数と大きさから計算する専門メディアです。自分で組み立てられる人には、その結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/kagu-kumitate/
+- https://reiclam.github.io/factory-5/kagu-kumitate/tool/
+- https://reiclam.github.io/factory-5/kagu-kumitate/guide1/
+- https://reiclam.github.io/factory-5/kagu-kumitate/guide2/
+- https://reiclam.github.io/factory-5/kagu-kumitate/plans/
+- https://reiclam.github.io/factory-5/kagu-kumitate/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

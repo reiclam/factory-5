@@ -1,0 +1,16 @@
+# AI動画編集代行の相談室
+
+> AI動画編集代行の相談室は、撮りっぱなしのホームビデオや行事の動画を形にしたい人のために、編集代行の総額を素材の量と仕上げの範囲から計算する専門メディアです。自分で編集できる範囲がある人には、その線引きも正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/douga-henshu/
+- https://reiclam.github.io/factory-5/douga-henshu/tool/
+- https://reiclam.github.io/factory-5/douga-henshu/guide1/
+- https://reiclam.github.io/factory-5/douga-henshu/guide2/
+- https://reiclam.github.io/factory-5/douga-henshu/plans/
+- https://reiclam.github.io/factory-5/douga-henshu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

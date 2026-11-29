@@ -1,0 +1,16 @@
+# AIフットケアの相談室
+
+> AIフットケアの相談室は、足裏の角質やタコ、魚の目が気になる人のために、フットケアサロンでのケアの費用と、皮膚科を受診すべき境目を整理する専門メディアです。サロンのケアは見た目と歩き心地の改善が中心で、痛みや炎症がある場合は医療の領域になります。巻き爪の治療とは別の、足裏の皮膚のケアに絞り、通う頻度まで含めた総額と、自宅ケアで足りる範囲を数字で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/footcare-salon-cost/
+- https://reiclam.github.io/factory-5/footcare-salon-cost/tool/
+- https://reiclam.github.io/factory-5/footcare-salon-cost/guide1/
+- https://reiclam.github.io/factory-5/footcare-salon-cost/guide2/
+- https://reiclam.github.io/factory-5/footcare-salon-cost/plans/
+- https://reiclam.github.io/factory-5/footcare-salon-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI集音器の相談室
+
+> AI集音器の相談室は、テレビや会話の聞き取りにくさを感じ始めた人のために、補聴器以外の聞こえ対策の費用と限界を整理する専門メディアです。集音器は手軽に買えますが、医療機器である補聴器とは仕組みも役割も違い、合わない使い方では満足できないこともあります。安く試せる範囲と、耳鼻科や補聴器の相談に進むべき境目を、金額と一緒に示します。聞こえの変化には病気が隠れる場合もあるため、受診の目安も併せて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shuonki-cost/
+- https://reiclam.github.io/factory-5/shuonki-cost/tool/
+- https://reiclam.github.io/factory-5/shuonki-cost/guide1/
+- https://reiclam.github.io/factory-5/shuonki-cost/guide2/
+- https://reiclam.github.io/factory-5/shuonki-cost/plans/
+- https://reiclam.github.io/factory-5/shuonki-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

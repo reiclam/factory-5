@@ -1,0 +1,16 @@
+# AI衛生管理者の相談室
+
+> AI衛生管理者の相談室は、第一種・第二種衛生管理者を目指す人のために、受験料と対策費用の総額を計算する専門メディアです。会社の規模によって選任が必要になる資格で、受験にも実務経験の要件があります。自分が受ける種別と、会社が費用を持つ範囲を確認しながら、総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/eisei-kanrisha-cost/
+- https://reiclam.github.io/factory-5/eisei-kanrisha-cost/tool/
+- https://reiclam.github.io/factory-5/eisei-kanrisha-cost/guide1/
+- https://reiclam.github.io/factory-5/eisei-kanrisha-cost/guide2/
+- https://reiclam.github.io/factory-5/eisei-kanrisha-cost/plans/
+- https://reiclam.github.io/factory-5/eisei-kanrisha-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

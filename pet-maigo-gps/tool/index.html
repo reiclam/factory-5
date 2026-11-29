@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ペット迷子対策の総額計算｜AIペットの迷子対策相談室</title><meta name="description" content="対策の進め方に近いボタンを押すと、初年度の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><link rel="canonical" href="https://reiclam.github.io/factory-5/pet-maigo-gps/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AIペットの迷子対策相談室"><meta property="og:title" content="ペット迷子対策の総額計算｜AIペットの迷子対策相談室"><meta property="og:description" content="対策の進め方に近いボタンを押すと、初年度の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><meta property="og:url" content="https://reiclam.github.io/factory-5/pet-maigo-gps/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AIペットの迷子対策相談室", "url": "https://reiclam.github.io/factory-5/pet-maigo-gps/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'pet-maigo-gps'});
+function helped(a,e){try{var p={site:'pet-maigo-gps',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'pet-maigo-gps'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AIペットの迷子対策相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">対策の3層</a><a href="../guide2/index.html">機器の選び方</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>ペット迷子対策の総額計算</h1>
+<p>対策の進め方に近いボタンを押すと、初年度の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。</p>
+<div class="answer"><div>まず答え（迷子札だけ整えるの場合）</div><div class="big" id="total">総額の目安 5,200円</div><div id="detail">迷子札と首輪の見直し一式 5,200円</div><div id="snote" style="margin-top:8px">識別に絞った構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="tag" data-note="識別に絞った構成です。">迷子札だけ整える</button><button class="scn" data-tags="gps" data-note="位置情報と通信費まで含めた構成です。">GPSまで使う</button><button class="scn" data-tags="full" data-note="脱走防止と散歩装備まで含めた構成です。">環境まで整える</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>迷子札と首輪の見直し一式</td><td>5,200円</td><td>識別の層を整える基本の一式</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>GPSトラッカー本体</td><td>11,800円</td><td>首輪に付ける位置情報の機器</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>GPSの通信費（1年分）</td><td>9,600円</td><td>位置情報サービスの年間の費用</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>脱走防止の環境用品（玄関と網戸）</td><td>13,500円</td><td>逃げる経路を塞ぐ環境の用品</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>散歩装備の買い替え（抜けにくいハーネス）</td><td>6,800円</td><td>逸走の多い経路への対策用品</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "迷子札と首輪の見直し一式", "price": 5200, "tags": ["tag", "gps", "full"]}, {"name": "GPSトラッカー本体", "price": 11800, "tags": ["gps", "full"]}, {"name": "GPSの通信費（1年分）", "price": 9600, "tags": ["gps", "full"]}, {"name": "脱走防止の環境用品（玄関と網戸）", "price": 13500, "tags": ["full"]}, {"name": "散歩装備の買い替え（抜けにくいハーネス）", "price": 6800, "tags": ["full"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AIペットの迷子対策相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

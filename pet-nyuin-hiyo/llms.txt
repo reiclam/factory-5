@@ -1,0 +1,16 @@
+# AIペット入院費用の相談室
+
+> AIペット入院費用の相談室は、愛犬愛猫の入院が決まり、費用の見通しが立たずに不安な人のために、軽い経過観察の入院・点滴治療の入院・集中管理の入院の3通りで総額を比べる専門メディアです。見積もりの聞き方と、支払いの段取りも案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/pet-nyuin-hiyo/
+- https://reiclam.github.io/factory-5/pet-nyuin-hiyo/tool/
+- https://reiclam.github.io/factory-5/pet-nyuin-hiyo/guide1/
+- https://reiclam.github.io/factory-5/pet-nyuin-hiyo/guide2/
+- https://reiclam.github.io/factory-5/pet-nyuin-hiyo/plans/
+- https://reiclam.github.io/factory-5/pet-nyuin-hiyo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIライフコーチングの相談室
+
+> AIライフコーチングの相談室は、目標や転機に向けて伴走してほしい人のために、ライフコーチングの費用と仕組みを整理する専門メディアです。コーチングの資格取得の案内とは別に、受ける側の費用に絞り、悩みの整理が中心のカウンセリングとの違い、契約期間単位の総額の組み立て方、体験セッションの使い方を数字で示します。心の不調の治療ではないという前提も併せて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/life-coaching-cost/
+- https://reiclam.github.io/factory-5/life-coaching-cost/tool/
+- https://reiclam.github.io/factory-5/life-coaching-cost/guide1/
+- https://reiclam.github.io/factory-5/life-coaching-cost/guide2/
+- https://reiclam.github.io/factory-5/life-coaching-cost/plans/
+- https://reiclam.github.io/factory-5/life-coaching-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

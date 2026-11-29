@@ -1,0 +1,16 @@
+# AI日帰り温泉の相談室
+
+> 日帰り温泉は入浴料だけ見ると安く見えますが、タオルのレンタル、食事、往復の交通費まで入れると1回の総額は倍近くになります。このサイトは通う頻度から月の総額を先に示し、回数券や会員料金との境目も考える相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/higaeri-onsen-cost/
+- https://reiclam.github.io/factory-5/higaeri-onsen-cost/tool/
+- https://reiclam.github.io/factory-5/higaeri-onsen-cost/guide1/
+- https://reiclam.github.io/factory-5/higaeri-onsen-cost/guide2/
+- https://reiclam.github.io/factory-5/higaeri-onsen-cost/plans/
+- https://reiclam.github.io/factory-5/higaeri-onsen-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

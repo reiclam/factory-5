@@ -1,0 +1,16 @@
+# AIブログ開設の相談室
+
+> AIブログ開設の相談室は、副業ブログを始めたい人のために、開設の初期費用と1年目の維持費の総額を計算する専門メディアです。無料ブログとの違いや、サーバー契約の期間で総額が変わる点が見えにくい分野です。有料テーマや教材を足す前に、続けるための最小構成の総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/blog-start-cost/
+- https://reiclam.github.io/factory-5/blog-start-cost/tool/
+- https://reiclam.github.io/factory-5/blog-start-cost/guide1/
+- https://reiclam.github.io/factory-5/blog-start-cost/guide2/
+- https://reiclam.github.io/factory-5/blog-start-cost/plans/
+- https://reiclam.github.io/factory-5/blog-start-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

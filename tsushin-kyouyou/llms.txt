@@ -1,0 +1,16 @@
+# AI通信講座の総額相談室
+
+> AI通信講座の総額相談室は、趣味や教養のために通信講座を考える大人のために、受講料と教材費、添削や延長にかかる費用をまとめて計算する専門メディアです。申し込みの安さに目が行きがちですが、終えるまでの総額と続け方で価値が変わります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/tsushin-kyouyou/
+- https://reiclam.github.io/factory-5/tsushin-kyouyou/tool/
+- https://reiclam.github.io/factory-5/tsushin-kyouyou/guide1/
+- https://reiclam.github.io/factory-5/tsushin-kyouyou/guide2/
+- https://reiclam.github.io/factory-5/tsushin-kyouyou/plans/
+- https://reiclam.github.io/factory-5/tsushin-kyouyou/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

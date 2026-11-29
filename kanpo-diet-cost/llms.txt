@@ -1,0 +1,16 @@
+# AI漢方ダイエットの相談室
+
+> AI漢方ダイエットの相談室は、体質に合わせた漢方で体重管理を考える人のために、漢方相談と漢方薬にかかる費用の仕組みを整理する専門メディアです。置き換え食品やジムの費用とは別に、漢方薬局やオンラインの漢方相談に絞り、相談料と薬代の内訳、続ける期間の目安、保険の対象になる場合との違いを数字で示します。漢方の効果の感じ方には個人差があり、体質の判断は専門家の相談が前提であることも併せて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/kanpo-diet-cost/
+- https://reiclam.github.io/factory-5/kanpo-diet-cost/tool/
+- https://reiclam.github.io/factory-5/kanpo-diet-cost/guide1/
+- https://reiclam.github.io/factory-5/kanpo-diet-cost/guide2/
+- https://reiclam.github.io/factory-5/kanpo-diet-cost/plans/
+- https://reiclam.github.io/factory-5/kanpo-diet-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

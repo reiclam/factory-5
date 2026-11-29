@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reiclam.github.io/factory-5/kanpo-diet-cost/sitemap.xml

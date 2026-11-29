@@ -1,0 +1,16 @@
+# AIデータサイエンス講座の相談室
+
+> AIデータサイエンス講座の相談室は、データ分析を学びたい人のために、講座の受講料の総額を計算する専門メディアです。統計の基礎から機械学習まで範囲が広く、講座の価格差も大きい分野です。数学の前提知識で必要な範囲が変わるため、自分の現在地に合った総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/data-science-koza-cost/
+- https://reiclam.github.io/factory-5/data-science-koza-cost/tool/
+- https://reiclam.github.io/factory-5/data-science-koza-cost/guide1/
+- https://reiclam.github.io/factory-5/data-science-koza-cost/guide2/
+- https://reiclam.github.io/factory-5/data-science-koza-cost/plans/
+- https://reiclam.github.io/factory-5/data-science-koza-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

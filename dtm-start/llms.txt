@@ -1,0 +1,16 @@
+# AI作曲DTMの相談室
+
+> DTMはパソコンがあれば始められるように見えて、制作ソフト、音を入出力する機材、モニター環境と段階的に費用が増えます。このサイトは、作りたい音楽の形から必要な機材を切り分け、総額を先に示す相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/dtm-start/
+- https://reiclam.github.io/factory-5/dtm-start/tool/
+- https://reiclam.github.io/factory-5/dtm-start/guide1/
+- https://reiclam.github.io/factory-5/dtm-start/guide2/
+- https://reiclam.github.io/factory-5/dtm-start/plans/
+- https://reiclam.github.io/factory-5/dtm-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

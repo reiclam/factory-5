@@ -1,0 +1,16 @@
+# AI犬のアレルギーケア相談室
+
+> AI犬のアレルギーケア相談室は、愛犬のかゆみや軟便が続き、フードの見直しを考え始めた人のために、除去食を試す構成・皮膚ケアを足す構成・検査と通院で進める構成の3通りで総額を比べる専門メディアです。自己判断の除去の危険も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/dog-allergy-care/
+- https://reiclam.github.io/factory-5/dog-allergy-care/tool/
+- https://reiclam.github.io/factory-5/dog-allergy-care/guide1/
+- https://reiclam.github.io/factory-5/dog-allergy-care/guide2/
+- https://reiclam.github.io/factory-5/dog-allergy-care/plans/
+- https://reiclam.github.io/factory-5/dog-allergy-care/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

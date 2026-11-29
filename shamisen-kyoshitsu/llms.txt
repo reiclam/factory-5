@@ -1,0 +1,16 @@
+# AI三味線の相談室
+
+> 三味線は流派によって使う楽器の種類が違い、糸や皮の維持も必要な楽器です。教室に入ってから楽器の種類が合わないと分かる失敗も起きます。このサイトは、流派と楽器の関係を先に整理し、開始の総額を示す相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shamisen-kyoshitsu/
+- https://reiclam.github.io/factory-5/shamisen-kyoshitsu/tool/
+- https://reiclam.github.io/factory-5/shamisen-kyoshitsu/guide1/
+- https://reiclam.github.io/factory-5/shamisen-kyoshitsu/guide2/
+- https://reiclam.github.io/factory-5/shamisen-kyoshitsu/plans/
+- https://reiclam.github.io/factory-5/shamisen-kyoshitsu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

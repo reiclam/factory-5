@@ -1,0 +1,16 @@
+# AIサウナ通いの相談室
+
+> AIサウナ通いの相談室は、サウナを日常の習慣にしたい人のために、施設の料金とグッズの総額を整理する専門メディアです。銭湯や温浴施設の都度払い、回数券、個室サウナの月額では得になる頻度が大きく違い、ブームでグッズも増えがちです。岩盤浴の通い方の案内とは別に、サウナそのものへの通いと道具に絞り、頻度別の総額と買いすぎないグッズの順番を数字で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/sauna-tsui-cost/
+- https://reiclam.github.io/factory-5/sauna-tsui-cost/tool/
+- https://reiclam.github.io/factory-5/sauna-tsui-cost/guide1/
+- https://reiclam.github.io/factory-5/sauna-tsui-cost/guide2/
+- https://reiclam.github.io/factory-5/sauna-tsui-cost/plans/
+- https://reiclam.github.io/factory-5/sauna-tsui-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

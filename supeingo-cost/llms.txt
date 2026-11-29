@@ -1,0 +1,16 @@
+# AIスペイン語学習の相談室
+
+> AIスペイン語学習の相談室は、スペイン語を学びたい人のために、レッスンと教材、検定にかかる1年目の総額を計算する専門メディアです。英語に比べて教室の選択肢が少なく、オンラインレッスンが中心になる言語です。発音は比較的取り組みやすい一方、動詞の活用の多さが最初の山になります。総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/supeingo-cost/
+- https://reiclam.github.io/factory-5/supeingo-cost/tool/
+- https://reiclam.github.io/factory-5/supeingo-cost/guide1/
+- https://reiclam.github.io/factory-5/supeingo-cost/guide2/
+- https://reiclam.github.io/factory-5/supeingo-cost/plans/
+- https://reiclam.github.io/factory-5/supeingo-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

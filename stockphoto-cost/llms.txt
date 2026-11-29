@@ -1,0 +1,16 @@
+# AIストックフォトの相談室
+
+> AIストックフォトの相談室は、写真販売を副業で始めたい人のために、撮影機材と編集環境にかかる初期費用を計算する専門メディアです。売上が積み上がるまで時間がかかる分野で、機材への先行投資が回収の見通しを難しくします。今ある機材で始められる範囲と、買い足す場合の総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/stockphoto-cost/
+- https://reiclam.github.io/factory-5/stockphoto-cost/tool/
+- https://reiclam.github.io/factory-5/stockphoto-cost/guide1/
+- https://reiclam.github.io/factory-5/stockphoto-cost/guide2/
+- https://reiclam.github.io/factory-5/stockphoto-cost/plans/
+- https://reiclam.github.io/factory-5/stockphoto-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

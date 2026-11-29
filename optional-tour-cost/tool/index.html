@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>現地ツアー総額計算｜AI現地ツアーの相談室</title><meta name="description" content="参加の形に近いボタンを選ぶと、追加費用まで入れた総額の目安が切り替わります。"><link rel="canonical" href="https://reiclam.github.io/factory-5/optional-tour-cost/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI現地ツアーの相談室"><meta property="og:title" content="現地ツアー総額計算｜AI現地ツアーの相談室"><meta property="og:description" content="参加の形に近いボタンを選ぶと、追加費用まで入れた総額の目安が切り替わります。"><meta property="og:url" content="https://reiclam.github.io/factory-5/optional-tour-cost/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI現地ツアーの相談室", "url": "https://reiclam.github.io/factory-5/optional-tour-cost/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'optional-tour-cost'});
+function helped(a,e){try{var p={site:'optional-tour-cost',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'optional-tour-cost'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI現地ツアーの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">価格の内訳</a><a href="../guide2/index.html">個人との比較</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>現地ツアー総額計算</h1>
+<p>参加の形に近いボタンを選ぶと、追加費用まで入れた総額の目安が切り替わります。</p>
+<div class="answer"><div>まず答え（半日ツアーに参加料だけで参加の場合）</div><div class="big" id="total">総額の目安 14,000円</div><div id="detail">半日ツアーの参加料（大人2人分を想定） 14,000円</div><div id="snote" style="margin-top:8px">最小構成のツアー参加</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="a" data-note="最小構成のツアー参加">半日ツアーに参加料だけで参加</button><button class="scn" data-tags="a,b" data-note="入場料と昼食を足した現実の総額">現地払いまで入れた実総額</button><button class="scn" data-tags="a,b,c" data-note="人数増と送迎まで入れた形">家族全員で送迎付きにする</button><button class="scn" data-tags="a,b,c,d" data-note="全項目を合わせた上限の形">1日ツアーに格上げしチップまで入れる全部入り</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>半日ツアーの参加料（大人2人分を想定）</td><td>14,000円</td><td>基本のツアー代</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>現地で払う入場料と昼食（2人分を想定）</td><td>7,000円</td><td>含まれないものの実費分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>ホテル送迎の追加と家族分の人数増（子ども2人分を想定）</td><td>12,000円</td><td>送迎と人数の上乗せ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>1日ツアーへの格上げ差額分（2人分を想定）</td><td>10,000円</td><td>行程を広げる場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>ガイドとドライバーへのチップ（1日分を想定）</td><td>3,000円</td><td>チップ慣習のある地域分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "半日ツアーの参加料（大人2人分を想定）", "price": 14000, "tags": ["a", "b", "c", "d"]}, {"name": "現地で払う入場料と昼食（2人分を想定）", "price": 7000, "tags": ["b", "c", "d"]}, {"name": "ホテル送迎の追加と家族分の人数増（子ども2人分を想定）", "price": 12000, "tags": ["c", "d"]}, {"name": "1日ツアーへの格上げ差額分（2人分を想定）", "price": 10000, "tags": ["d"]}, {"name": "ガイドとドライバーへのチップ（1日分を想定）", "price": 3000, "tags": ["d"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI現地ツアーの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

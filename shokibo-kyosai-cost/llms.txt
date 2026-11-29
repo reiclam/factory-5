@@ -1,0 +1,16 @@
+# AI小規模企業共済の相談室
+
+> AI小規模企業共済の相談室は、個人事業主と小規模企業の役員のために、小規模企業共済の掛金の1年分の総額を計算する専門メディアです。退職後の備えと節税の両面で語られる制度ですが、掛金は毎月の固定支出になります。収入の波に合わせた掛金の置き方と、年間の総額を先に把握することを案内します。掛金は将来受け取る備えであり、費用として消えるものではない点も分けて説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shokibo-kyosai-cost/
+- https://reiclam.github.io/factory-5/shokibo-kyosai-cost/tool/
+- https://reiclam.github.io/factory-5/shokibo-kyosai-cost/guide1/
+- https://reiclam.github.io/factory-5/shokibo-kyosai-cost/guide2/
+- https://reiclam.github.io/factory-5/shokibo-kyosai-cost/plans/
+- https://reiclam.github.io/factory-5/shokibo-kyosai-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

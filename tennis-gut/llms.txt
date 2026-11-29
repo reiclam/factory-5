@@ -1,0 +1,16 @@
+# AIガット張替えの相談室
+
+> AIガット張替えの相談室は、テニスを続ける中でガットの替え時が分からない人のために、張替えの総額を頻度と種類から計算する専門メディアです。まだ替えなくていい状態については、その見分け方も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/tennis-gut/
+- https://reiclam.github.io/factory-5/tennis-gut/tool/
+- https://reiclam.github.io/factory-5/tennis-gut/guide1/
+- https://reiclam.github.io/factory-5/tennis-gut/guide2/
+- https://reiclam.github.io/factory-5/tennis-gut/plans/
+- https://reiclam.github.io/factory-5/tennis-gut/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

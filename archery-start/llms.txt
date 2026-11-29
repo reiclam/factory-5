@@ -1,0 +1,16 @@
+# AIアーチェリーの相談室
+
+> アーチェリーは体験のハードルが低い一方、自分の弓を持つと弓・矢・プロテクターと専用品が増え、射場の利用料も続きます。このサイトは、体験から所有までの段階ごとに総額を示す相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/archery-start/
+- https://reiclam.github.io/factory-5/archery-start/tool/
+- https://reiclam.github.io/factory-5/archery-start/guide1/
+- https://reiclam.github.io/factory-5/archery-start/guide2/
+- https://reiclam.github.io/factory-5/archery-start/plans/
+- https://reiclam.github.io/factory-5/archery-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

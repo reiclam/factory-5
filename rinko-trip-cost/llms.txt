@@ -1,0 +1,16 @@
+# AI輪行サイクリングの相談室
+
+> 輪行は自転車を袋に入れて電車で運ぶ旅の形で、輪行袋の費用、宿、補給食、現地でのトラブル対策まで総額が見えにくい楽しみです。このサイトは、1泊の輪行旅を基準に総額を先に示す相談室です。ロードバイク購入そのものは扱いません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/rinko-trip-cost/
+- https://reiclam.github.io/factory-5/rinko-trip-cost/tool/
+- https://reiclam.github.io/factory-5/rinko-trip-cost/guide1/
+- https://reiclam.github.io/factory-5/rinko-trip-cost/guide2/
+- https://reiclam.github.io/factory-5/rinko-trip-cost/plans/
+- https://reiclam.github.io/factory-5/rinko-trip-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI合唱の相談室
+
+> 合唱は楽器が不要な分始めやすい趣味ですが、団費のほかに楽譜代、演奏会の負担金、衣装代が積み上がります。このサイトは、団の種類ごとの総額を先に示し、体験参加から判断する順番を手伝う相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/choir-start/
+- https://reiclam.github.io/factory-5/choir-start/tool/
+- https://reiclam.github.io/factory-5/choir-start/guide1/
+- https://reiclam.github.io/factory-5/choir-start/guide2/
+- https://reiclam.github.io/factory-5/choir-start/plans/
+- https://reiclam.github.io/factory-5/choir-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

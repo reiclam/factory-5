@@ -1,0 +1,16 @@
+# AI測量士補の相談室
+
+> AI測量士補の相談室は、測量士補を目指す人のために、受験料と対策費用の総額を計算する専門メディアです。土地家屋調査士の受験にも繋がる資格で、計算問題の比重が高い試験です。数学の基礎で必要な対策が変わるため、自分の現在地に合った総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/sokuryoshi-ho-cost/
+- https://reiclam.github.io/factory-5/sokuryoshi-ho-cost/tool/
+- https://reiclam.github.io/factory-5/sokuryoshi-ho-cost/guide1/
+- https://reiclam.github.io/factory-5/sokuryoshi-ho-cost/guide2/
+- https://reiclam.github.io/factory-5/sokuryoshi-ho-cost/plans/
+- https://reiclam.github.io/factory-5/sokuryoshi-ho-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

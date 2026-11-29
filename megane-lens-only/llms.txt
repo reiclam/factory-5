@@ -1,0 +1,16 @@
+# AIメガネのレンズ交換の相談室
+
+> AIメガネのレンズ交換の相談室は、度数が合わなくなったけれど今のフレームが気に入っている人のために、レンズだけを交換する場合の費用と条件を整理する専門メディアです。レンズ交換は買い替えより安く済むことが多い一方、フレームの状態やレンズの種類によっては割高になる場合もあります。処方箋の費用まで含めた総額と、買い替えた方が得になる境目を数字で示します。既存のメガネ適合の案内とは別に、レンズ交換だけに絞った相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/megane-lens-only/
+- https://reiclam.github.io/factory-5/megane-lens-only/tool/
+- https://reiclam.github.io/factory-5/megane-lens-only/guide1/
+- https://reiclam.github.io/factory-5/megane-lens-only/guide2/
+- https://reiclam.github.io/factory-5/megane-lens-only/plans/
+- https://reiclam.github.io/factory-5/megane-lens-only/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

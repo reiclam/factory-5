@@ -1,0 +1,16 @@
+# AIペットシッター副業の相談室
+
+> AIペットシッター副業の相談室は、動物の世話を副業にしたい人のために、資格の取得と事業の登録、保険にかかる初期費用を計算する専門メディアです。動物を預かる仕事には、動物取扱業の登録など法的な手続きが関わります。好きだけでは始められない部分を確認しながら、総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/petsitter-fukugyo-cost/
+- https://reiclam.github.io/factory-5/petsitter-fukugyo-cost/tool/
+- https://reiclam.github.io/factory-5/petsitter-fukugyo-cost/guide1/
+- https://reiclam.github.io/factory-5/petsitter-fukugyo-cost/guide2/
+- https://reiclam.github.io/factory-5/petsitter-fukugyo-cost/plans/
+- https://reiclam.github.io/factory-5/petsitter-fukugyo-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

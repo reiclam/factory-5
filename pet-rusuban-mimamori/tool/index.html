@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ペット見守り用品の総額計算｜AIペット見守り用品の相談室</title><meta name="description" content="整え方に近いボタンを押すと、用品の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><link rel="canonical" href="https://reiclam.github.io/factory-5/pet-rusuban-mimamori/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AIペット見守り用品の相談室"><meta property="og:title" content="ペット見守り用品の総額計算｜AIペット見守り用品の相談室"><meta property="og:description" content="整え方に近いボタンを押すと、用品の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><meta property="og:url" content="https://reiclam.github.io/factory-5/pet-rusuban-mimamori/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AIペット見守り用品の相談室", "url": "https://reiclam.github.io/factory-5/pet-rusuban-mimamori/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'pet-rusuban-mimamori'});
+function helped(a,e){try{var p={site:'pet-rusuban-mimamori',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'pet-rusuban-mimamori'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AIペット見守り用品の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">カメラの選び方</a><a href="../guide2/index.html">給餌器の注意点</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>ペット見守り用品の総額計算</h1>
+<p>整え方に近いボタンを押すと、用品の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。</p>
+<div class="answer"><div>まず答え（カメラだけ用意するの場合）</div><div class="big" id="total">総額の目安 15,800円</div><div id="detail">見守りカメラ（固定式） 9,800円 ＋ 録画保存の年間費用（クラウド分） 6,000円</div><div id="snote" style="margin-top:8px">様子の確認に絞った構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="cam" data-note="様子の確認に絞った構成です。">カメラだけ用意する</button><button class="scn" data-tags="feed" data-note="食事と水の管理まで含めた構成です。">給餌まで自動化する</button><button class="scn" data-tags="full" data-note="電源の備えまで含めた構成です。">停電対策まで含める</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>見守りカメラ（固定式）</td><td>9,800円</td><td>様子を確認する基本のカメラ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>自動給餌器（タイマー式）</td><td>12,800円</td><td>日中の食事の時間を守る給餌器</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>自動給水器（循環式）</td><td>7,600円</td><td>水の鮮度を保つ給水器</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>録画保存の年間費用（クラウド分）</td><td>6,000円</td><td>映像を残すための年間の費用</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>停電対策用品（電池と予備電源一式）</td><td>8,400円</td><td>止まらないための備えの用品</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "見守りカメラ（固定式）", "price": 9800, "tags": ["cam", "feed", "full"]}, {"name": "自動給餌器（タイマー式）", "price": 12800, "tags": ["feed", "full"]}, {"name": "自動給水器（循環式）", "price": 7600, "tags": ["feed", "full"]}, {"name": "録画保存の年間費用（クラウド分）", "price": 6000, "tags": ["cam", "feed", "full"]}, {"name": "停電対策用品（電池と予備電源一式）", "price": 8400, "tags": ["full"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AIペット見守り用品の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

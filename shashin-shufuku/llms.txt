@@ -1,0 +1,16 @@
+# AI写真修復の相談室
+
+> AI写真修復の相談室は、色あせや破れで傷んだ家族写真を残したい人のために、写真修復の総額を傷みの程度と枚数から計算する専門メディアです。スキャンだけで足りる写真がある場合も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shashin-shufuku/
+- https://reiclam.github.io/factory-5/shashin-shufuku/tool/
+- https://reiclam.github.io/factory-5/shashin-shufuku/guide1/
+- https://reiclam.github.io/factory-5/shashin-shufuku/guide2/
+- https://reiclam.github.io/factory-5/shashin-shufuku/plans/
+- https://reiclam.github.io/factory-5/shashin-shufuku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

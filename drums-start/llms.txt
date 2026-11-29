@@ -1,0 +1,16 @@
+# AIドラムの相談室
+
+> ドラムは楽器本体より先に「どこで叩くか」が問題になります。電子ドラムを置ける家か、スタジオで借りるかで初期費用も月々の費用もまったく違います。このサイトは住まいの条件から始め方を切り分け、それぞれの総額を先に示す相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/drums-start/
+- https://reiclam.github.io/factory-5/drums-start/tool/
+- https://reiclam.github.io/factory-5/drums-start/guide1/
+- https://reiclam.github.io/factory-5/drums-start/guide2/
+- https://reiclam.github.io/factory-5/drums-start/plans/
+- https://reiclam.github.io/factory-5/drums-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIオンライン講座の適合室
+
+> AIオンライン講座の適合室は、動画で学べる月額制サービスや単品講座の購入を考える大人のために、自分の生活と目的に合う形式を判定する専門メディアです。学び放題は見なければ費用だけが残るため、合う合わないの見極めが先です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/online-koza-fit/
+- https://reiclam.github.io/factory-5/online-koza-fit/tool/
+- https://reiclam.github.io/factory-5/online-koza-fit/guide1/
+- https://reiclam.github.io/factory-5/online-koza-fit/guide2/
+- https://reiclam.github.io/factory-5/online-koza-fit/plans/
+- https://reiclam.github.io/factory-5/online-koza-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

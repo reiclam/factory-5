@@ -1,0 +1,16 @@
+# AI手芸・編み物の相談室
+
+> AI手芸・編み物の相談室は、編み物や手芸を大人になって始めたい・再開したい人のために、教室の月謝と毛糸などの材料費、道具代をまとめて計算する専門メディアです。材料の買いだめで総額が膨らみやすい趣味で、買い方の設計が大切です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shugei-adult/
+- https://reiclam.github.io/factory-5/shugei-adult/tool/
+- https://reiclam.github.io/factory-5/shugei-adult/guide1/
+- https://reiclam.github.io/factory-5/shugei-adult/guide2/
+- https://reiclam.github.io/factory-5/shugei-adult/plans/
+- https://reiclam.github.io/factory-5/shugei-adult/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

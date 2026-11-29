@@ -1,0 +1,16 @@
+# AI行政書士の相談室
+
+> AI行政書士の相談室は、行政書士試験を目指す人のために、受験料と対策費用の総額を計算する専門メディアです。受験資格に制限がなく挑戦しやすい一方、法律の学習量が多く、講座の価格差も大きい資格です。独学・通信・通学のどれか1つの形式で総額を組み、記述式対策の要否まで含めて先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/gyoseishoshi-cost/
+- https://reiclam.github.io/factory-5/gyoseishoshi-cost/tool/
+- https://reiclam.github.io/factory-5/gyoseishoshi-cost/guide1/
+- https://reiclam.github.io/factory-5/gyoseishoshi-cost/guide2/
+- https://reiclam.github.io/factory-5/gyoseishoshi-cost/plans/
+- https://reiclam.github.io/factory-5/gyoseishoshi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

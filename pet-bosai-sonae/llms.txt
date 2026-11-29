@@ -1,0 +1,16 @@
+# AIペットの防災備え室
+
+> AIペットの防災備え室は、災害時にペットとどう避難するかで必要な物が変わり、何をどれだけ備えるべきか分からない人のために、徒歩避難・車避難・在宅避難の3通りで備蓄の総額を比べる専門メディアです。備蓄は多いほど安心とは限らず、期限切れで捨てる量が増えるだけの買い方も含めて正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/pet-bosai-sonae/
+- https://reiclam.github.io/factory-5/pet-bosai-sonae/tool/
+- https://reiclam.github.io/factory-5/pet-bosai-sonae/guide1/
+- https://reiclam.github.io/factory-5/pet-bosai-sonae/guide2/
+- https://reiclam.github.io/factory-5/pet-bosai-sonae/plans/
+- https://reiclam.github.io/factory-5/pet-bosai-sonae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI空港アクセスの相談室
+
+> 空港までの移動は、電車代だけ見て決めると家族人数分で跳ね上がり、自家用車の駐車場代は日数で効いてきます。このサイトは、人数・日数・荷物の量という条件から空港アクセスの総額を比べ、往復で一番無理のない手段を選ぶための相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/kukou-access-cost/
+- https://reiclam.github.io/factory-5/kukou-access-cost/tool/
+- https://reiclam.github.io/factory-5/kukou-access-cost/guide1/
+- https://reiclam.github.io/factory-5/kukou-access-cost/guide2/
+- https://reiclam.github.io/factory-5/kukou-access-cost/plans/
+- https://reiclam.github.io/factory-5/kukou-access-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI熱帯魚水槽の相談室
+
+> AI熱帯魚水槽の相談室は、水槽セットの価格だけでは維持費が見えない人のために、小型水槽の最小構成・標準構成・水草と本格ろ過の構成の3通りで総額を比べる専門メディアです。魚を入れる前に水を作る期間が必要なことも含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/nettai-gyo-suiso/
+- https://reiclam.github.io/factory-5/nettai-gyo-suiso/tool/
+- https://reiclam.github.io/factory-5/nettai-gyo-suiso/guide1/
+- https://reiclam.github.io/factory-5/nettai-gyo-suiso/guide2/
+- https://reiclam.github.io/factory-5/nettai-gyo-suiso/plans/
+- https://reiclam.github.io/factory-5/nettai-gyo-suiso/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

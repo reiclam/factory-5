@@ -1,0 +1,16 @@
+# AIスキーレンタルの相談室
+
+> 年に数回しか滑らない人にとって、スキーは買うよりレンタルの方が合理的なことが多い一方、レンタル代は1回ごとにウェアや小物が積み上がります。このサイトは、滑る回数からレンタル派の年間総額を出し、購入に切り替える境目も含めて判断する相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/ski-rental-cost/
+- https://reiclam.github.io/factory-5/ski-rental-cost/tool/
+- https://reiclam.github.io/factory-5/ski-rental-cost/guide1/
+- https://reiclam.github.io/factory-5/ski-rental-cost/guide2/
+- https://reiclam.github.io/factory-5/ski-rental-cost/plans/
+- https://reiclam.github.io/factory-5/ski-rental-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

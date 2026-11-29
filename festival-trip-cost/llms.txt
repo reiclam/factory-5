@@ -1,0 +1,16 @@
+# AI祭り遠征の相談室
+
+> 大きな祭りや花火大会は、有料席の価格だけでは総額が読めず、混雑する交通や宿の繁忙期料金、屋台の出費が重なります。このサイトは、席の種類と泊まるかどうかから遠征の総額を先に示し、無料エリアとの境目も考える相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/festival-trip-cost/
+- https://reiclam.github.io/factory-5/festival-trip-cost/tool/
+- https://reiclam.github.io/factory-5/festival-trip-cost/guide1/
+- https://reiclam.github.io/factory-5/festival-trip-cost/guide2/
+- https://reiclam.github.io/factory-5/festival-trip-cost/plans/
+- https://reiclam.github.io/factory-5/festival-trip-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

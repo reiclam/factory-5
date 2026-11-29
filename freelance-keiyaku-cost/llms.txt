@@ -1,0 +1,16 @@
+# AIフリーランス契約の相談室
+
+> AIフリーランス契約の相談室は、フリーランスのために、契約書のレビュー依頼と電子契約サービスの費用の1年分の総額を計算する専門メディアです。契約トラブルは起きてからでは高くつきますが、備えにいくらかけるべきかは見えにくい分野です。契約の件数と金額の大きさで備えの範囲が変わるため、自分の取引に合った総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/freelance-keiyaku-cost/
+- https://reiclam.github.io/factory-5/freelance-keiyaku-cost/tool/
+- https://reiclam.github.io/factory-5/freelance-keiyaku-cost/guide1/
+- https://reiclam.github.io/factory-5/freelance-keiyaku-cost/guide2/
+- https://reiclam.github.io/factory-5/freelance-keiyaku-cost/plans/
+- https://reiclam.github.io/factory-5/freelance-keiyaku-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

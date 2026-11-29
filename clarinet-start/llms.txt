@@ -1,0 +1,16 @@
+# AIクラリネットの相談室
+
+> クラリネットは木管ならではの消耗品であるリードが継続的に必要で、本体の素材（樹脂か木製か）でも価格と維持が変わります。このサイトは、始め方の条件ごとに消耗品まで含めた総額を先に示す相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/clarinet-start/
+- https://reiclam.github.io/factory-5/clarinet-start/tool/
+- https://reiclam.github.io/factory-5/clarinet-start/guide1/
+- https://reiclam.github.io/factory-5/clarinet-start/guide2/
+- https://reiclam.github.io/factory-5/clarinet-start/plans/
+- https://reiclam.github.io/factory-5/clarinet-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

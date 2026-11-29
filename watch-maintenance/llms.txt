@@ -1,0 +1,16 @@
+# AI腕時計の相談室
+
+> 機械式腕時計は購入価格ばかり注目されますが、数年ごとのオーバーホール、ベルト交換、防水検査と維持費が続きます。このサイトは、買う前に維持費まで入れた総額を示し、維持の計画まで手伝う相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/watch-maintenance/
+- https://reiclam.github.io/factory-5/watch-maintenance/tool/
+- https://reiclam.github.io/factory-5/watch-maintenance/guide1/
+- https://reiclam.github.io/factory-5/watch-maintenance/guide2/
+- https://reiclam.github.io/factory-5/watch-maintenance/plans/
+- https://reiclam.github.io/factory-5/watch-maintenance/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI遠方面接の相談室
+
+> AI遠方面接の相談室は、遠方の会社を受ける人のために、面接の交通費と宿泊費の総額を計算する専門メディアです。会社が負担する範囲は会社ごとに違い、案内に書かれていないことも多い分野です。訪問回数と前泊の要否で総額が変わるため、応募の段階で見通しを立てることを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/mensetsu-ensen-cost/
+- https://reiclam.github.io/factory-5/mensetsu-ensen-cost/tool/
+- https://reiclam.github.io/factory-5/mensetsu-ensen-cost/guide1/
+- https://reiclam.github.io/factory-5/mensetsu-ensen-cost/guide2/
+- https://reiclam.github.io/factory-5/mensetsu-ensen-cost/plans/
+- https://reiclam.github.io/factory-5/mensetsu-ensen-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

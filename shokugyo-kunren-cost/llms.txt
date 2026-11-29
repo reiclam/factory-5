@@ -1,0 +1,16 @@
+# AI職業訓練の相談室
+
+> AI職業訓練の相談室は、求職者支援訓練や公共職業訓練を考えている人のために、受講期間中にかかる費用の総額を計算する専門メディアです。授業料は無料の訓練が多い一方、テキスト代や検定料、通学の交通費は自己負担になります。受講中の生活の見通しと合わせて、総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shokugyo-kunren-cost/
+- https://reiclam.github.io/factory-5/shokugyo-kunren-cost/tool/
+- https://reiclam.github.io/factory-5/shokugyo-kunren-cost/guide1/
+- https://reiclam.github.io/factory-5/shokugyo-kunren-cost/guide2/
+- https://reiclam.github.io/factory-5/shokugyo-kunren-cost/plans/
+- https://reiclam.github.io/factory-5/shokugyo-kunren-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

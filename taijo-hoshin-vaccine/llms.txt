@@ -1,0 +1,16 @@
+# AI帯状疱疹ワクチンの相談室
+
+> AI帯状疱疹ワクチンの相談室は、50代以降に案内されることが多い帯状疱疹ワクチンについて、2種類のワクチンの費用と回数の違いを整理する専門メディアです。1回で済むタイプと2回打つタイプでは総額も助成の扱いも違い、自治体によっては費用の一部が助成されます。効果の感じ方には個人差がある前提で、払う金額と回数の負担を数字で比べてから選べるようにします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/taijo-hoshin-vaccine/
+- https://reiclam.github.io/factory-5/taijo-hoshin-vaccine/tool/
+- https://reiclam.github.io/factory-5/taijo-hoshin-vaccine/guide1/
+- https://reiclam.github.io/factory-5/taijo-hoshin-vaccine/guide2/
+- https://reiclam.github.io/factory-5/taijo-hoshin-vaccine/plans/
+- https://reiclam.github.io/factory-5/taijo-hoshin-vaccine/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

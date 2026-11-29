@@ -1,0 +1,16 @@
+# AI退職代行の相談室
+
+> AI退職代行の相談室は、退職代行サービスの利用を考えている人のために、料金の内訳と総額を計算する専門メディアです。料金の表示は一律に見えますが、運営主体の種類によって、会社との交渉ができる範囲と料金が変わります。有給の扱いや書類の受け取りまで含めて、総額と選び方を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/taishoku-daiko-cost/
+- https://reiclam.github.io/factory-5/taishoku-daiko-cost/tool/
+- https://reiclam.github.io/factory-5/taishoku-daiko-cost/guide1/
+- https://reiclam.github.io/factory-5/taishoku-daiko-cost/guide2/
+- https://reiclam.github.io/factory-5/taishoku-daiko-cost/plans/
+- https://reiclam.github.io/factory-5/taishoku-daiko-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

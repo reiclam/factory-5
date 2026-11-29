@@ -1,0 +1,16 @@
+# AIドッグラン利用の相談室
+
+> AIドッグラン利用の相談室は、民営ドッグランをどれくらい使うと何が得かが見えない人のために、月2回・月4回・毎週通う場合の3通りで年間総額を比べる専門メディアです。年間パスを買って元が取れる頻度の境目も正直に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/
+- https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/tool/
+- https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/guide1/
+- https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/guide2/
+- https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/plans/
+- https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

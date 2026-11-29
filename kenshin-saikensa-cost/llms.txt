@@ -1,0 +1,16 @@
+# AI健診の再検査費用の相談室
+
+> AI健診の再検査費用の相談室は、健康診断で「要再検査」「要精密検査」と判定された人のために、その後の検査にかかる自己負担の目安を判定内容別に計算する専門メディアです。異常なしと書かれていない項目があると不安になりますが、再検査の多くは保険診療で受けられます。受ける検査の種類と窓口負担の割合で総額がどう変わるかを、数字で先に置きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/kenshin-saikensa-cost/
+- https://reiclam.github.io/factory-5/kenshin-saikensa-cost/tool/
+- https://reiclam.github.io/factory-5/kenshin-saikensa-cost/guide1/
+- https://reiclam.github.io/factory-5/kenshin-saikensa-cost/guide2/
+- https://reiclam.github.io/factory-5/kenshin-saikensa-cost/plans/
+- https://reiclam.github.io/factory-5/kenshin-saikensa-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

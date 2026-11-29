@@ -1,0 +1,16 @@
+# AIワカサギ釣りの相談室
+
+> ワカサギ釣りは小さな魚のわりに専用道具が多く、電動リールや穂先、釣り場のドーム船や氷上の利用料まで総額が見えにくい釣りです。このサイトは、レンタルで済む範囲と買う範囲を切り分けて総額を示す相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/wakasagi-tsuri/
+- https://reiclam.github.io/factory-5/wakasagi-tsuri/tool/
+- https://reiclam.github.io/factory-5/wakasagi-tsuri/guide1/
+- https://reiclam.github.io/factory-5/wakasagi-tsuri/guide2/
+- https://reiclam.github.io/factory-5/wakasagi-tsuri/plans/
+- https://reiclam.github.io/factory-5/wakasagi-tsuri/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

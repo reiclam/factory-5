@@ -1,0 +1,16 @@
+# AI水彩画の相談室
+
+> 水彩画は初期費用が小さい趣味に見えますが、消耗する水彩紙と絵具の買い足しが続き、スケッチに出かける楽しみも加わります。このサイトは、描く頻度から年間の総額を先に示す相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/watercolor-start/
+- https://reiclam.github.io/factory-5/watercolor-start/tool/
+- https://reiclam.github.io/factory-5/watercolor-start/guide1/
+- https://reiclam.github.io/factory-5/watercolor-start/guide2/
+- https://reiclam.github.io/factory-5/watercolor-start/plans/
+- https://reiclam.github.io/factory-5/watercolor-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI温泉通いの相談室
+
+> AI温泉通いの相談室は、旅行ではなく日常の習慣として温泉に通いたい人のために、日帰り温泉施設の料金の仕組みと総額を整理する専門メディアです。都度払い、回数券、月額会員では、得になる頻度の境目がはっきり分かれます。温泉旅行の選び方の案内とは別に、近所の施設へ通い続ける場合の費用に絞り、交通費まで含めた総額と、通わなくなるリスクの見方を数字で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/onsen-tsui-cost/
+- https://reiclam.github.io/factory-5/onsen-tsui-cost/tool/
+- https://reiclam.github.io/factory-5/onsen-tsui-cost/guide1/
+- https://reiclam.github.io/factory-5/onsen-tsui-cost/guide2/
+- https://reiclam.github.io/factory-5/onsen-tsui-cost/plans/
+- https://reiclam.github.io/factory-5/onsen-tsui-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

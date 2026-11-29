@@ -1,0 +1,16 @@
+# AI中小企業診断士の相談室
+
+> AI中小企業診断士の相談室は、中小企業診断士を目指す会社員のために、一次試験・二次試験の受験料と対策費用の総額を計算する専門メディアです。科目数が多く勉強期間が長くなりやすい資格で、講座の分割払いが総額を見えにくくします。独学・通信・通学のうち自分が続ける形式を1つ選び、その形式の総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shindanshi-cost/
+- https://reiclam.github.io/factory-5/shindanshi-cost/tool/
+- https://reiclam.github.io/factory-5/shindanshi-cost/guide1/
+- https://reiclam.github.io/factory-5/shindanshi-cost/guide2/
+- https://reiclam.github.io/factory-5/shindanshi-cost/plans/
+- https://reiclam.github.io/factory-5/shindanshi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

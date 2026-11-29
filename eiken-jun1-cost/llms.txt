@@ -1,0 +1,16 @@
+# AI英検上級の相談室
+
+> AI英検上級の相談室は、英検準1級と1級を目指す社会人・大学生のために、受験料と対策費用の総額を計算する専門メディアです。級が上がるほど1回の受験料が高く、不合格のたびに同じ額がかかります。独学で進める人と講座を使う人では総額が大きく違うため、自分の英語力の現在地に近い構成で先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/eiken-jun1-cost/
+- https://reiclam.github.io/factory-5/eiken-jun1-cost/tool/
+- https://reiclam.github.io/factory-5/eiken-jun1-cost/guide1/
+- https://reiclam.github.io/factory-5/eiken-jun1-cost/guide2/
+- https://reiclam.github.io/factory-5/eiken-jun1-cost/plans/
+- https://reiclam.github.io/factory-5/eiken-jun1-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

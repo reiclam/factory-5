@@ -1,0 +1,16 @@
+# AI骨密度検診の相談室
+
+> AI骨密度検診の相談室は、骨粗しょう症が気になり始めた人のために、骨密度を測る検査の費用と受け方を整理する専門メディアです。自治体の検診で安く受けられる年齢と、自費で医療機関にかかる場合では負担が大きく違います。骨折してから治療するより、測って知る方が負担は小さい一方で、若いうちから頻繁に測る必要もありません。年齢と機会に合った受け方を数字で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/hone-kenshin-cost/
+- https://reiclam.github.io/factory-5/hone-kenshin-cost/tool/
+- https://reiclam.github.io/factory-5/hone-kenshin-cost/guide1/
+- https://reiclam.github.io/factory-5/hone-kenshin-cost/guide2/
+- https://reiclam.github.io/factory-5/hone-kenshin-cost/plans/
+- https://reiclam.github.io/factory-5/hone-kenshin-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

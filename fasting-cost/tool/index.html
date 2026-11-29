@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ファスティングの総額計算｜AIファスティングの相談室</title><meta name="description" content="自分の実施の形に近いボタンを押すと、ファスティングにかかる総額の目安が切り替わります。準備品と前後の期間を含めた目安です。"><link rel="canonical" href="https://reiclam.github.io/factory-5/fasting-cost/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AIファスティングの相談室"><meta property="og:title" content="ファスティングの総額計算｜AIファスティングの相談室"><meta property="og:description" content="自分の実施の形に近いボタンを押すと、ファスティングにかかる総額の目安が切り替わります。準備品と前後の期間を含めた目安です。"><meta property="og:url" content="https://reiclam.github.io/factory-5/fasting-cost/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AIファスティングの相談室", "url": "https://reiclam.github.io/factory-5/fasting-cost/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'fasting-cost'});
+function helped(a,e){try{var p={site:'fasting-cost',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'fasting-cost'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AIファスティングの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">実施の形</a><a href="../guide2/index.html">日程の組み立て</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>ファスティングの総額計算</h1>
+<p>自分の実施の形に近いボタンを押すと、ファスティングにかかる総額の目安が切り替わります。準備品と前後の期間を含めた目安です。</p>
+<div class="answer"><div>まず答え（自宅で実施するの場合）</div><div class="big" id="total">総額の目安 23,000円</div><div id="detail">酵素ドリンク等の準備品一式（自宅実施分） 15,000円 ＋ 実施前の体調相談（オンライン） 8,000円</div><div id="snote" style="margin-top:8px">準備品だけで自宅実施する構成です。経験者向けの前提です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="home" data-note="準備品だけで自宅実施する構成です。経験者向けの前提です。">自宅で実施する</button><button class="scn" data-tags="guide" data-note="指導と相談が付くプランで実施する構成です。">指導つきで実施する</button><button class="scn" data-tags="facility" data-note="宿泊施設で実施する構成です。総額が最も大きくなります。">施設で実施する</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>酵素ドリンク等の準備品一式（自宅実施分）</td><td>15,000円</td><td>指定のドリンクと回復食の食材を含む準備品</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>指導つきプラン（準備品と実施中の相談込み）</td><td>45,000円</td><td>指導者のサポートを含むプラン。準備品はプラン内に含む前提</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>施設での宿泊実施（2泊・食事指導込み）</td><td>98,000円</td><td>宿泊施設で環境ごと整えて実施する形</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>実施前の体調相談（オンライン）</td><td>8,000円</td><td>可否を確認する相談分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "酵素ドリンク等の準備品一式（自宅実施分）", "price": 15000, "tags": ["home"]}, {"name": "指導つきプラン（準備品と実施中の相談込み）", "price": 45000, "tags": ["guide"]}, {"name": "施設での宿泊実施（2泊・食事指導込み）", "price": 98000, "tags": ["facility"]}, {"name": "実施前の体調相談（オンライン）", "price": 8000, "tags": ["home"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AIファスティングの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

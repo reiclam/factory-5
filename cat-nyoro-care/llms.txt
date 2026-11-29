@@ -1,0 +1,16 @@
+# AI猫の尿路ケア相談室
+
+> AI猫の尿路ケア相談室は、愛猫が尿路結石と診断され、療法食の継続費用に驚いた人のために、療法食だけの構成・尿検査を続ける構成・水飲み環境まで整える構成の3通りで総額を比べる専門メディアです。自己判断で療法食を始める危険も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/cat-nyoro-care/
+- https://reiclam.github.io/factory-5/cat-nyoro-care/tool/
+- https://reiclam.github.io/factory-5/cat-nyoro-care/guide1/
+- https://reiclam.github.io/factory-5/cat-nyoro-care/guide2/
+- https://reiclam.github.io/factory-5/cat-nyoro-care/plans/
+- https://reiclam.github.io/factory-5/cat-nyoro-care/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

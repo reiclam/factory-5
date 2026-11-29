@@ -1,0 +1,16 @@
+# AI耳鼻科の耳掃除の相談室
+
+> AI耳鼻科の耳掃除の相談室は、耳の詰まり感や聞こえにくさが気になる人のために、耳鼻科で耳垢を取ってもらう場合の費用と受診の目安を整理する専門メディアです。耳垢は本来自然に排出されるため、全員が定期的に取る必要はありませんが、詰まってしまった場合は自宅で無理に取るより医療機関が安全です。保険診療で済む範囲と、自宅ケアで十分な場合の線引きを数字と一緒に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/mimikaki-ent-cost/
+- https://reiclam.github.io/factory-5/mimikaki-ent-cost/tool/
+- https://reiclam.github.io/factory-5/mimikaki-ent-cost/guide1/
+- https://reiclam.github.io/factory-5/mimikaki-ent-cost/guide2/
+- https://reiclam.github.io/factory-5/mimikaki-ent-cost/plans/
+- https://reiclam.github.io/factory-5/mimikaki-ent-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

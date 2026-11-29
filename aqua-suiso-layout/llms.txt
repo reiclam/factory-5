@@ -1,0 +1,16 @@
+# AI水草水槽の相談室
+
+> AI水草水槽の相談室は、緑の絨毯のような水景に憧れるが設備の費用が見えない人のために、照明だけ強化する構成・CO2を入れる標準構成・本格レイアウトの構成の3通りで総額を比べる専門メディアです。育たない水草を買い続ける失敗の防ぎ方も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/aqua-suiso-layout/
+- https://reiclam.github.io/factory-5/aqua-suiso-layout/tool/
+- https://reiclam.github.io/factory-5/aqua-suiso-layout/guide1/
+- https://reiclam.github.io/factory-5/aqua-suiso-layout/guide2/
+- https://reiclam.github.io/factory-5/aqua-suiso-layout/plans/
+- https://reiclam.github.io/factory-5/aqua-suiso-layout/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

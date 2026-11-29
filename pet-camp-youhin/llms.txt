@@ -1,0 +1,16 @@
+# AIペットとキャンプの相談室
+
+> AIペットとキャンプの相談室は、愛犬とキャンプに行きたいが専用用品と場のルールが見えない人のために、最低限の用品・標準的な用品・連泊と暑さ対策まで含む構成の3通りで総額を比べる専門メディアです。犬が苦手な環境なら連れて行かない判断も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/pet-camp-youhin/
+- https://reiclam.github.io/factory-5/pet-camp-youhin/tool/
+- https://reiclam.github.io/factory-5/pet-camp-youhin/guide1/
+- https://reiclam.github.io/factory-5/pet-camp-youhin/guide2/
+- https://reiclam.github.io/factory-5/pet-camp-youhin/plans/
+- https://reiclam.github.io/factory-5/pet-camp-youhin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

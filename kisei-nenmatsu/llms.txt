@@ -1,0 +1,16 @@
+# AI年末帰省の総額相談室
+
+> AI年末帰省の総額相談室は、年末年始に実家へ帰る人のために、交通費と手土産、滞在中の食費や初詣などの出費をまとめて計算する専門メディアです。予約の時期で交通費が大きく変わるため、早めの総額把握が家計を助けます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/kisei-nenmatsu/
+- https://reiclam.github.io/factory-5/kisei-nenmatsu/tool/
+- https://reiclam.github.io/factory-5/kisei-nenmatsu/guide1/
+- https://reiclam.github.io/factory-5/kisei-nenmatsu/guide2/
+- https://reiclam.github.io/factory-5/kisei-nenmatsu/plans/
+- https://reiclam.github.io/factory-5/kisei-nenmatsu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

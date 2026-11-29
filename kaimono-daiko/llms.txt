@@ -1,0 +1,16 @@
+# AI買い物代行の相談室
+
+> AI買い物代行の相談室は、体力や時間の事情で買い物が負担になった人のために、買い物代行サービスの月額総額を頼み方から計算する専門メディアです。ネットスーパーで足りる人には、その結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/kaimono-daiko/
+- https://reiclam.github.io/factory-5/kaimono-daiko/tool/
+- https://reiclam.github.io/factory-5/kaimono-daiko/guide1/
+- https://reiclam.github.io/factory-5/kaimono-daiko/guide2/
+- https://reiclam.github.io/factory-5/kaimono-daiko/plans/
+- https://reiclam.github.io/factory-5/kaimono-daiko/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

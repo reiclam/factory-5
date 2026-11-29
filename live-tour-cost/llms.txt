@@ -1,0 +1,16 @@
+# AIライブ遠征の相談室
+
+> ライブのチケット代ばかり気にして遠征費を見積もらないと、交通と宿で予算が崩れます。このサイトはファンクラブの会費やグッズ代とは切り離し、遠征そのものにかかる交通・宿・現地費だけを総額化して、行く本数を決める材料にする相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/live-tour-cost/
+- https://reiclam.github.io/factory-5/live-tour-cost/tool/
+- https://reiclam.github.io/factory-5/live-tour-cost/guide1/
+- https://reiclam.github.io/factory-5/live-tour-cost/guide2/
+- https://reiclam.github.io/factory-5/live-tour-cost/plans/
+- https://reiclam.github.io/factory-5/live-tour-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

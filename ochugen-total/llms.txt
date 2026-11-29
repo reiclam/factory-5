@@ -1,0 +1,16 @@
+# AIお中元の総額相談室
+
+> AIお中元の総額相談室は、毎年お中元の手配をする人のために、贈り先ごとの品物代と送料をまとめて計算する専門メディアです。贈り先の棚卸しと、やめる判断の進め方も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/ochugen-total/
+- https://reiclam.github.io/factory-5/ochugen-total/tool/
+- https://reiclam.github.io/factory-5/ochugen-total/guide1/
+- https://reiclam.github.io/factory-5/ochugen-total/guide2/
+- https://reiclam.github.io/factory-5/ochugen-total/plans/
+- https://reiclam.github.io/factory-5/ochugen-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI洗濯代行の相談室
+
+> AI洗濯代行の相談室は、洗濯に時間を取られている人や体調の波で洗濯が滞る人のために、洗濯代行サービスの月額総額を出し方から計算する専門メディアです。コインランドリーで足りる人には、その結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/sentaku-daiko/
+- https://reiclam.github.io/factory-5/sentaku-daiko/tool/
+- https://reiclam.github.io/factory-5/sentaku-daiko/guide1/
+- https://reiclam.github.io/factory-5/sentaku-daiko/guide2/
+- https://reiclam.github.io/factory-5/sentaku-daiko/plans/
+- https://reiclam.github.io/factory-5/sentaku-daiko/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

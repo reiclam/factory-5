@@ -1,0 +1,16 @@
+# AIスーツケースレンタルの相談室
+
+> スーツケースは買えば保管場所を取り、借りれば日数料金と往復送料がかかります。このサイトは、旅行の頻度と日数からレンタルの総額を計算し、年に何回使えば購入が有利になるかの境目を示す相談室です。購入そのものの選び方は扱わず、借りる側の総額に絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/suitcase-rental-cost/
+- https://reiclam.github.io/factory-5/suitcase-rental-cost/tool/
+- https://reiclam.github.io/factory-5/suitcase-rental-cost/guide1/
+- https://reiclam.github.io/factory-5/suitcase-rental-cost/guide2/
+- https://reiclam.github.io/factory-5/suitcase-rental-cost/plans/
+- https://reiclam.github.io/factory-5/suitcase-rental-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

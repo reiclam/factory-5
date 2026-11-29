@@ -1,0 +1,16 @@
+# AIお墓参り代行の相談室
+
+> AIお墓参り代行の相談室は、遠方や体調の事情でお墓に行けない人のために、代行サービスの料金と内容をまとめて計算する専門メディアです。清掃の範囲と報告の形で費用と満足が変わるため、比べ方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/hakamairi-daiko/
+- https://reiclam.github.io/factory-5/hakamairi-daiko/tool/
+- https://reiclam.github.io/factory-5/hakamairi-daiko/guide1/
+- https://reiclam.github.io/factory-5/hakamairi-daiko/guide2/
+- https://reiclam.github.io/factory-5/hakamairi-daiko/plans/
+- https://reiclam.github.io/factory-5/hakamairi-daiko/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

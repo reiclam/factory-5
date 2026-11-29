@@ -1,0 +1,16 @@
+# AI肺炎球菌ワクチンの相談室
+
+> AI肺炎球菌ワクチンの相談室は、高齢者肺炎球菌ワクチンについて、定期接種として公費助成で受けられる場合と、自費で受ける場合の費用の違いを整理する専門メディアです。対象年齢は節目の年に限られる自治体が多く、知らないまま過ぎると自費との差が大きくなります。まず対象かどうかを確認し、対象外なら総額を見て医師と相談する順番を案内します。効果の感じ方には個人差がある前提で書いています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/haienkyukin-vaccine/
+- https://reiclam.github.io/factory-5/haienkyukin-vaccine/tool/
+- https://reiclam.github.io/factory-5/haienkyukin-vaccine/guide1/
+- https://reiclam.github.io/factory-5/haienkyukin-vaccine/guide2/
+- https://reiclam.github.io/factory-5/haienkyukin-vaccine/plans/
+- https://reiclam.github.io/factory-5/haienkyukin-vaccine/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIレコード収集の相談室
+
+> レコード集めは盤の購入費だけでなく、クリーニング用品、保管のスリーブと棚、プレーヤーの針の交換と、集めた後の費用が積み上がります。このサイトは、所有枚数から収集を続ける総額を先に示す相談室です。再生機材そのものの選び方は扱いません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/vinyl-collect/
+- https://reiclam.github.io/factory-5/vinyl-collect/tool/
+- https://reiclam.github.io/factory-5/vinyl-collect/guide1/
+- https://reiclam.github.io/factory-5/vinyl-collect/guide2/
+- https://reiclam.github.io/factory-5/vinyl-collect/plans/
+- https://reiclam.github.io/factory-5/vinyl-collect/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI税理士科目の相談室
+
+> AI税理士科目の相談室は、税理士試験を目指す人のために、科目ごとの受験料と対策費用を計算する専門メディアです。科目合格制で長期間にわたる挑戦になるため、1科目の価格だけでなく、合格までの年数で総額が大きく変わります。最初に受ける科目の選び方と、選んだ勉強形式の総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/zeirishi-kamoku-cost/
+- https://reiclam.github.io/factory-5/zeirishi-kamoku-cost/tool/
+- https://reiclam.github.io/factory-5/zeirishi-kamoku-cost/guide1/
+- https://reiclam.github.io/factory-5/zeirishi-kamoku-cost/guide2/
+- https://reiclam.github.io/factory-5/zeirishi-kamoku-cost/plans/
+- https://reiclam.github.io/factory-5/zeirishi-kamoku-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

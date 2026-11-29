@@ -1,0 +1,16 @@
+# AI HPVワクチンの相談室
+
+> AI HPVワクチンの相談室は、子宮頸がん予防に関わるHPVワクチンについて、公費の対象になる場合と自費になる場合の費用の違いを整理する専門メディアです。対象年齢の幅と接種回数が人によって違い、知らずに自費で始めてしまうと大きな負担になります。まず自分や子どもが公費の対象かを確認し、対象外なら回数と総額を数字で見てから決める順番を案内します。効果や副反応の判断は医師の説明が前提です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/hpv-vaccine-cost/
+- https://reiclam.github.io/factory-5/hpv-vaccine-cost/tool/
+- https://reiclam.github.io/factory-5/hpv-vaccine-cost/guide1/
+- https://reiclam.github.io/factory-5/hpv-vaccine-cost/guide2/
+- https://reiclam.github.io/factory-5/hpv-vaccine-cost/plans/
+- https://reiclam.github.io/factory-5/hpv-vaccine-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

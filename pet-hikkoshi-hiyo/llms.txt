@@ -1,0 +1,16 @@
+# AIペット可への引っ越し相談室
+
+> AIペット可への引っ越し相談室は、ペット可物件への引っ越しで通常の引っ越し費用のほかに何が増えるかが見えない人のために、最小の追加・標準的な追加・退去精算まで見込む追加の3通りで総額を比べる専門メディアです。契約書のペット条項の読み方も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/pet-hikkoshi-hiyo/
+- https://reiclam.github.io/factory-5/pet-hikkoshi-hiyo/tool/
+- https://reiclam.github.io/factory-5/pet-hikkoshi-hiyo/guide1/
+- https://reiclam.github.io/factory-5/pet-hikkoshi-hiyo/guide2/
+- https://reiclam.github.io/factory-5/pet-hikkoshi-hiyo/plans/
+- https://reiclam.github.io/factory-5/pet-hikkoshi-hiyo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

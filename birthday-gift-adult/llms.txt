@@ -1,0 +1,16 @@
+# AI大人の誕生日プレゼント相談室
+
+> AI大人の誕生日プレゼント相談室は、大人同士の誕生日のお祝いに悩む人のために、プレゼントの予算と食事会の費用をまとめて計算する専門メディアです。相手との関係で相場感が変わる悩みに、総額の物差しを用意します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/birthday-gift-adult/
+- https://reiclam.github.io/factory-5/birthday-gift-adult/tool/
+- https://reiclam.github.io/factory-5/birthday-gift-adult/guide1/
+- https://reiclam.github.io/factory-5/birthday-gift-adult/guide2/
+- https://reiclam.github.io/factory-5/birthday-gift-adult/plans/
+- https://reiclam.github.io/factory-5/birthday-gift-adult/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

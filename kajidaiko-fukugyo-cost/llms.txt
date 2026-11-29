@@ -1,0 +1,16 @@
+# AI家事代行副業の相談室
+
+> AI家事代行副業の相談室は、家事代行を副業で始めたい人のために、仕事の登録と道具、保険にかかる初期費用を計算する専門メディアです。代行会社に登録する形と、自分で依頼を受ける形で、必要な準備と費用が変わります。掃除道具は依頼先の物を使う場合も多く、買いすぎを防ぎながら総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/kajidaiko-fukugyo-cost/
+- https://reiclam.github.io/factory-5/kajidaiko-fukugyo-cost/tool/
+- https://reiclam.github.io/factory-5/kajidaiko-fukugyo-cost/guide1/
+- https://reiclam.github.io/factory-5/kajidaiko-fukugyo-cost/guide2/
+- https://reiclam.github.io/factory-5/kajidaiko-fukugyo-cost/plans/
+- https://reiclam.github.io/factory-5/kajidaiko-fukugyo-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

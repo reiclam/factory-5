@@ -1,0 +1,16 @@
+# AIペット見守り用品の相談室
+
+> AIペット見守り用品の相談室は、留守中のペットの様子が心配で見守り用品を考え始めた人のために、カメラだけの最小構成・給餌まで自動化する標準構成・停電対策まで含む構成の3通りで総額を比べる専門メディアです。用品が留守の長さの代わりにはならないことも含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/pet-rusuban-mimamori/
+- https://reiclam.github.io/factory-5/pet-rusuban-mimamori/tool/
+- https://reiclam.github.io/factory-5/pet-rusuban-mimamori/guide1/
+- https://reiclam.github.io/factory-5/pet-rusuban-mimamori/guide2/
+- https://reiclam.github.io/factory-5/pet-rusuban-mimamori/plans/
+- https://reiclam.github.io/factory-5/pet-rusuban-mimamori/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

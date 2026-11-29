@@ -1,0 +1,16 @@
+# AIペットの迷子対策相談室
+
+> AIペットの迷子対策相談室は、脱走や逸走の不安から位置情報の道具を考え始めた人のために、迷子札だけの最小構成・GPSを使う標準構成・首輪と環境まで整える構成の3通りで総額を比べる専門メディアです。道具より先に、逃がさない環境が本体であることも伝えます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/pet-maigo-gps/
+- https://reiclam.github.io/factory-5/pet-maigo-gps/tool/
+- https://reiclam.github.io/factory-5/pet-maigo-gps/guide1/
+- https://reiclam.github.io/factory-5/pet-maigo-gps/guide2/
+- https://reiclam.github.io/factory-5/pet-maigo-gps/plans/
+- https://reiclam.github.io/factory-5/pet-maigo-gps/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

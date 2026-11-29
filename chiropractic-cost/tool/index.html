@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>カイロプラクティックの総額計算｜AIカイロプラクティックの相談室</title><meta name="description" content="自分の通い方に近いボタンを押すと、施術にかかる総額の目安が切り替わります。払い方は重ねず、単独の構成で数えています。"><link rel="canonical" href="https://reiclam.github.io/factory-5/chiropractic-cost/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AIカイロプラクティックの相談室"><meta property="og:title" content="カイロプラクティックの総額計算｜AIカイロプラクティックの相談室"><meta property="og:description" content="自分の通い方に近いボタンを押すと、施術にかかる総額の目安が切り替わります。払い方は重ねず、単独の構成で数えています。"><meta property="og:url" content="https://reiclam.github.io/factory-5/chiropractic-cost/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AIカイロプラクティックの相談室", "url": "https://reiclam.github.io/factory-5/chiropractic-cost/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'chiropractic-cost'});
+function helped(a,e){try{var p={site:'chiropractic-cost',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'chiropractic-cost'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AIカイロプラクティックの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">料金と資格</a><a href="../guide2/index.html">受診の境目</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>カイロプラクティックの総額計算</h1>
+<p>自分の通い方に近いボタンを押すと、施術にかかる総額の目安が切り替わります。払い方は重ねず、単独の構成で数えています。</p>
+<div class="answer"><div>まず答え（初回だけ試すの場合）</div><div class="big" id="total">総額の目安 14,000円</div><div id="detail">初回施術（カウンセリング込み） 9,000円 ＋ 姿勢チェックと説明のみの相談 5,000円</div><div id="snote" style="margin-top:8px">初回の施術だけを受けて、体の反応を見る構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="first" data-note="初回の施術だけを受けて、体の反応を見る構成です。">初回だけ試す</button><button class="scn" data-tags="tanpatsu" data-note="回数券を買わず、単発払いで3回通って変化を確かめる構成です。">単発で3回試す</button><button class="scn" data-tags="kaisu" data-note="回数券だけを買って通う構成です。単発払いは重ねていません。">回数券で通う</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>初回施術（カウンセリング込み）</td><td>9,000円</td><td>体の状態の聞き取りと初回の施術分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>継続施術を単発で3回受ける（期間パッケージ）</td><td>21,000円</td><td>単発払いで3回分をまとめて計上。回数券は買わない前提</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>回数券6回分</td><td>39,000円</td><td>まとめて買う回数券の総額。単発払いとは重ねない</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>姿勢チェックと説明のみの相談</td><td>5,000円</td><td>施術を受けず相談だけする場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "初回施術（カウンセリング込み）", "price": 9000, "tags": ["first"]}, {"name": "継続施術を単発で3回受ける（期間パッケージ）", "price": 21000, "tags": ["tanpatsu"]}, {"name": "回数券6回分", "price": 39000, "tags": ["kaisu"]}, {"name": "姿勢チェックと説明のみの相談", "price": 5000, "tags": ["first"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AIカイロプラクティックの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

@@ -1,0 +1,16 @@
+# AI所得補償保険の相談室
+
+> AI所得補償保険の相談室は、フリーランスのために、病気やけがで働けない期間に備える所得補償保険の保険料の1年分の総額を計算する専門メディアです。会社員の傷病手当のような公的な支えが薄い働き方で、保険料と補償の範囲の釣り合いが見えにくい分野です。免責の期間と給付の期間で総額が変わるため、先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shotoku-hosho-cost/
+- https://reiclam.github.io/factory-5/shotoku-hosho-cost/tool/
+- https://reiclam.github.io/factory-5/shotoku-hosho-cost/guide1/
+- https://reiclam.github.io/factory-5/shotoku-hosho-cost/guide2/
+- https://reiclam.github.io/factory-5/shotoku-hosho-cost/plans/
+- https://reiclam.github.io/factory-5/shotoku-hosho-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

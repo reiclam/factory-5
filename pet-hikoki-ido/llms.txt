@@ -1,0 +1,16 @@
+# AIペットと飛行機の相談室
+
+> AIペットと飛行機の相談室は、引っ越しや帰省でペットを飛行機に乗せる必要が出た人のために、預けのみの最小構成・クレート購入を含む標準構成・体調管理まで厚くした構成の3通りで総額を比べる専門メディアです。乗せない方がよい条件も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/pet-hikoki-ido/
+- https://reiclam.github.io/factory-5/pet-hikoki-ido/tool/
+- https://reiclam.github.io/factory-5/pet-hikoki-ido/guide1/
+- https://reiclam.github.io/factory-5/pet-hikoki-ido/guide2/
+- https://reiclam.github.io/factory-5/pet-hikoki-ido/plans/
+- https://reiclam.github.io/factory-5/pet-hikoki-ido/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

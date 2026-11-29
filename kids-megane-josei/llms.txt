@@ -1,0 +1,16 @@
+# AI子どものメガネ助成の相談室
+
+> AI子どものメガネ助成の相談室は、弱視などの治療のために子どものメガネを作る家庭のために、健康保険の療養費の仕組みと自己負担の目安を整理する専門メディアです。治療用眼鏡は通常のメガネと違い、医師の指示のもとで作ると保険給付の対象になる場合があり、知っているかどうかで負担が大きく変わります。給付の上限と年齢の条件、申請の手順、成長に伴う買い替えまで含めた総額を先に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/kids-megane-josei/
+- https://reiclam.github.io/factory-5/kids-megane-josei/tool/
+- https://reiclam.github.io/factory-5/kids-megane-josei/guide1/
+- https://reiclam.github.io/factory-5/kids-megane-josei/guide2/
+- https://reiclam.github.io/factory-5/kids-megane-josei/plans/
+- https://reiclam.github.io/factory-5/kids-megane-josei/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

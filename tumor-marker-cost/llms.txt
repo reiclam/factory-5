@@ -1,0 +1,16 @@
+# AI腫瘍マーカー検査の相談室
+
+> AI腫瘍マーカー検査の相談室は、人間ドックや健診のオプションとして案内される腫瘍マーカーなどの自費血液検査について、費用と結果の意味を整理する専門メディアです。これらの検査は早期発見の決め手のように見えますが、数値が上がっても病気とは限らず、正常でも安心の保証にはなりません。払う前に、検査で分かることと分からないことを切り分け、項目の選びすぎを防ぎます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/tumor-marker-cost/
+- https://reiclam.github.io/factory-5/tumor-marker-cost/tool/
+- https://reiclam.github.io/factory-5/tumor-marker-cost/guide1/
+- https://reiclam.github.io/factory-5/tumor-marker-cost/guide2/
+- https://reiclam.github.io/factory-5/tumor-marker-cost/plans/
+- https://reiclam.github.io/factory-5/tumor-marker-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

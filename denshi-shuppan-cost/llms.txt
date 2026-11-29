@@ -1,0 +1,16 @@
+# AI電子書籍出版の相談室
+
+> AI電子書籍出版の相談室は、自分の本を電子書籍で出したい人のために、原稿の準備から表紙制作、校正までの費用の総額を計算する専門メディアです。出版自体の登録は無料でも、表紙や編集を外注すると費用が出ます。自分でやる範囲と頼む範囲を分けて、1冊目の総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/denshi-shuppan-cost/
+- https://reiclam.github.io/factory-5/denshi-shuppan-cost/tool/
+- https://reiclam.github.io/factory-5/denshi-shuppan-cost/guide1/
+- https://reiclam.github.io/factory-5/denshi-shuppan-cost/guide2/
+- https://reiclam.github.io/factory-5/denshi-shuppan-cost/plans/
+- https://reiclam.github.io/factory-5/denshi-shuppan-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

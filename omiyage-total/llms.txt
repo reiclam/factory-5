@@ -1,0 +1,16 @@
+# AIお土産の相談室
+
+> 旅行先で「あの人にも買わなきゃ」と買い足し続け、気づけば荷物も予算も膨らむ——お土産は旅行費用の中で一番コントロールを失いやすい部分です。このサイトは、配る相手の人数、個包装か箱入りか、持ち帰るか送るかを先に決め、お土産の総額を出発前に固定するための相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/omiyage-total/
+- https://reiclam.github.io/factory-5/omiyage-total/tool/
+- https://reiclam.github.io/factory-5/omiyage-total/guide1/
+- https://reiclam.github.io/factory-5/omiyage-total/guide2/
+- https://reiclam.github.io/factory-5/omiyage-total/plans/
+- https://reiclam.github.io/factory-5/omiyage-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

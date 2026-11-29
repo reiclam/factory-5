@@ -1,0 +1,16 @@
+# AIストレッチ専門店の相談室
+
+> AIストレッチ専門店の相談室は、体の硬さや姿勢の崩れが気になる人のために、ストレッチ専門店に通う場合の費用の仕組みを整理する専門メディアです。整体やマッサージとは目的が違い、施術者が体を伸ばすことで柔軟性を高める通い方になります。都度払いと回数券では1回あたりの単価が変わり、通う期間の前提で総額が逆転することもあります。二重払いにならないよう、どちらか一方の構成で比べる形で数字を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/stretch-senmon-cost/
+- https://reiclam.github.io/factory-5/stretch-senmon-cost/tool/
+- https://reiclam.github.io/factory-5/stretch-senmon-cost/guide1/
+- https://reiclam.github.io/factory-5/stretch-senmon-cost/guide2/
+- https://reiclam.github.io/factory-5/stretch-senmon-cost/plans/
+- https://reiclam.github.io/factory-5/stretch-senmon-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

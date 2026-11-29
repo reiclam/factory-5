@@ -1,0 +1,16 @@
+# AI渡航ワクチンの相談室
+
+> AI渡航ワクチンの相談室は、海外出張や留学、途上国への旅行を控えた人のために、出発前に打つ予防接種の費用と回数の見通しを整理する専門メディアです。渡航ワクチンは種類ごとに必要な回数と間隔が違い、出発直前に駆け込むと打ち切れない組み合わせもあります。行き先で勧められる種類と、残り週数から逆算した総額を先に置き、無理のない計画にします。効果には個人差がある前提で、医学的判断はトラベルクリニックの医師に委ねます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/tokou-vaccine-cost/
+- https://reiclam.github.io/factory-5/tokou-vaccine-cost/tool/
+- https://reiclam.github.io/factory-5/tokou-vaccine-cost/guide1/
+- https://reiclam.github.io/factory-5/tokou-vaccine-cost/guide2/
+- https://reiclam.github.io/factory-5/tokou-vaccine-cost/plans/
+- https://reiclam.github.io/factory-5/tokou-vaccine-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

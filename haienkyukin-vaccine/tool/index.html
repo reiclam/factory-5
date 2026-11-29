@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>肺炎球菌ワクチンの自己負担計算｜AI肺炎球菌ワクチンの相談室</title><meta name="description" content="自分の受け方に近いボタンを押すと、自己負担の目安が切り替わります。対象かどうかは自治体の対象表で確認してください。"><link rel="canonical" href="https://reiclam.github.io/factory-5/haienkyukin-vaccine/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI肺炎球菌ワクチンの相談室"><meta property="og:title" content="肺炎球菌ワクチンの自己負担計算｜AI肺炎球菌ワクチンの相談室"><meta property="og:description" content="自分の受け方に近いボタンを押すと、自己負担の目安が切り替わります。対象かどうかは自治体の対象表で確認してください。"><meta property="og:url" content="https://reiclam.github.io/factory-5/haienkyukin-vaccine/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI肺炎球菌ワクチンの相談室", "url": "https://reiclam.github.io/factory-5/haienkyukin-vaccine/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'haienkyukin-vaccine'});
+function helped(a,e){try{var p={site:'haienkyukin-vaccine',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'haienkyukin-vaccine'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI肺炎球菌ワクチンの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">定期接種の仕組み</a><a href="../guide2/index.html">接種歴の確認</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>肺炎球菌ワクチンの自己負担計算</h1>
+<p>自分の受け方に近いボタンを押すと、自己負担の目安が切り替わります。対象かどうかは自治体の対象表で確認してください。</p>
+<div class="answer"><div>まず答え（定期接種で受けるの場合）</div><div class="big" id="total">総額の目安 5,000円</div><div id="detail">定期接種の自己負担（公費助成あり） 3,000円 ＋ 接種当日の予診と体調確認 2,000円</div><div id="snote" style="margin-top:8px">対象年齢の期間内に、公費助成のある定期接種として受ける構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="teiki" data-note="対象年齢の期間内に、公費助成のある定期接種として受ける構成です。">定期接種で受ける</button><button class="scn" data-tags="jihi" data-note="対象の時期を外れて、自費で受ける構成です。">自費で受ける</button><button class="scn" data-tags="soudan" data-note="打つかどうかを決める前に、医師へ接種歴の確認相談だけする構成です。">まず接種歴を確認する</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>定期接種の自己負担（公費助成あり）</td><td>3,000円</td><td>対象年齢の期間内に定期接種として受ける場合の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>自費接種（医療機関の価格・1回分）</td><td>9,000円</td><td>対象外の時期に自費で受ける場合の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>接種歴の確認相談（診察のみ）</td><td>3,000円</td><td>記録が曖昧で、打つ前に医師へ確認相談だけする場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>接種当日の予診と体調確認</td><td>2,000円</td><td>接種前に行う予診分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "定期接種の自己負担（公費助成あり）", "price": 3000, "tags": ["teiki"]}, {"name": "自費接種（医療機関の価格・1回分）", "price": 9000, "tags": ["jihi"]}, {"name": "接種歴の確認相談（診察のみ）", "price": 3000, "tags": ["soudan"]}, {"name": "接種当日の予診と体調確認", "price": 2000, "tags": ["teiki"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI肺炎球菌ワクチンの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

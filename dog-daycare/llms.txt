@@ -1,0 +1,16 @@
+# AI犬のデイケア相談室
+
+> AI犬のデイケア相談室は、共働きの留守番や社会化のために日中預かりを考え始めた人のために、週1回・週2回・週3回以上の3通りで月額総額を比べる専門メディアです。訓練の教室とは目的が違うこと、毎日預ける必要はないことも含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/dog-daycare/
+- https://reiclam.github.io/factory-5/dog-daycare/tool/
+- https://reiclam.github.io/factory-5/dog-daycare/guide1/
+- https://reiclam.github.io/factory-5/dog-daycare/guide2/
+- https://reiclam.github.io/factory-5/dog-daycare/plans/
+- https://reiclam.github.io/factory-5/dog-daycare/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ドッグランの年間総額計算｜AIドッグラン利用の相談室</title><meta name="description" content="通う頻度に近いボタンを押すと、1年分の利用料の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><link rel="canonical" href="https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AIドッグラン利用の相談室"><meta property="og:title" content="ドッグランの年間総額計算｜AIドッグラン利用の相談室"><meta property="og:description" content="通う頻度に近いボタンを押すと、1年分の利用料の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。"><meta property="og:url" content="https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AIドッグラン利用の相談室", "url": "https://reiclam.github.io/factory-5/dogrun-nenkan-ryo/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'dogrun-nenkan-ryo'});
+function helped(a,e){try{var p={site:'dogrun-nenkan-ryo',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'dogrun-nenkan-ryo'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AIドッグラン利用の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">損益分岐</a><a href="../guide2/index.html">事故を避ける</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>ドッグランの年間総額計算</h1>
+<p>通う頻度に近いボタンを押すと、1年分の利用料の合計が切り替わります。価格は相場の目安（出典なし・要確認）です。</p>
+<div class="answer"><div>まず答え（月2回を都度払いの場合）</div><div class="big" id="total">総額の目安 27,100円</div><div id="detail">都度払いでの利用（月2回・1年分） 21,600円 ＋ 初回登録料と更新手続き分 5,500円</div><div id="snote" style="margin-top:8px">様子を見ながら通う構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="m2" data-note="様子を見ながら通う構成です。">月2回を都度払い</button><button class="scn" data-tags="m4" data-note="定期的に通う標準的な構成です。">月4回を回数券で</button><button class="scn" data-tags="mw" data-note="パスに切り替えた場合の構成です。">毎週通って年間パス</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>都度払いでの利用（月2回・1年分）</td><td>21,600円</td><td>様子を見ながら通う場合の年分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>回数券での利用（月4回・1年分）</td><td>38,400円</td><td>定期的に通う場合の回数券の年分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>年間パスへの切り替え差額分</td><td>9,600円</td><td>回数券からパスに変えた場合の差額の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>初回登録料と更新手続き分</td><td>5,500円</td><td>登録とワクチン証明の更新にかかる分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>汚れ対策と帰宅後のケア用品（1年分）</td><td>7,200円</td><td>足洗いとシャンプーなどの年分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "都度払いでの利用（月2回・1年分）", "price": 21600, "tags": ["m2"]}, {"name": "回数券での利用（月4回・1年分）", "price": 38400, "tags": ["m4", "mw"]}, {"name": "年間パスへの切り替え差額分", "price": 9600, "tags": ["mw"]}, {"name": "初回登録料と更新手続き分", "price": 5500, "tags": ["m2", "m4", "mw"]}, {"name": "汚れ対策と帰宅後のケア用品（1年分）", "price": 7200, "tags": ["m4", "mw"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AIドッグラン利用の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

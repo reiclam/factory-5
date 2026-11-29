@@ -1,0 +1,16 @@
+# AI日本語教師の相談室
+
+> AI日本語教師の相談室は、日本語教師を目指す人のために、養成講座の受講料と試験対策の総額を計算する専門メディアです。国家資格化で制度が変わり、養成講座の修了と試験の合格の関係が分かりにくくなっています。目指す働き方によって必要なルートが違うため、総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/nihongo-kyoshi-cost/
+- https://reiclam.github.io/factory-5/nihongo-kyoshi-cost/tool/
+- https://reiclam.github.io/factory-5/nihongo-kyoshi-cost/guide1/
+- https://reiclam.github.io/factory-5/nihongo-kyoshi-cost/guide2/
+- https://reiclam.github.io/factory-5/nihongo-kyoshi-cost/plans/
+- https://reiclam.github.io/factory-5/nihongo-kyoshi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

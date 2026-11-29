@@ -1,0 +1,16 @@
+# AI美容注射の相談室
+
+> AI美容注射の相談室は、美容クリニックの点滴や注射メニューに関心がある人のために、その費用と頻度の目安を整理する専門メディアです。レーザーなどの施術の案内とは別に、点滴・注射だけに絞り、メニューごとの単価の違い、通う頻度で膨らむ月額の総額、効果の感じ方に個人差がある前提での続け方を示します。体の状態によっては受けられない場合もあり、医師の診察が前提であることも併せて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/biyou-chusha-cost/
+- https://reiclam.github.io/factory-5/biyou-chusha-cost/tool/
+- https://reiclam.github.io/factory-5/biyou-chusha-cost/guide1/
+- https://reiclam.github.io/factory-5/biyou-chusha-cost/guide2/
+- https://reiclam.github.io/factory-5/biyou-chusha-cost/plans/
+- https://reiclam.github.io/factory-5/biyou-chusha-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

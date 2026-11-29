@@ -1,0 +1,16 @@
+# AIボランティアの始め方相談室
+
+> AIボランティアの始め方相談室は、地域や社会のために何かしたい人のために、活動の始め方と負担の見極めをチェックする専門メディアです。費用は小さくても時間と交通の負担があるため、続けられる範囲の確認が先です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/volunteer-start/
+- https://reiclam.github.io/factory-5/volunteer-start/tool/
+- https://reiclam.github.io/factory-5/volunteer-start/guide1/
+- https://reiclam.github.io/factory-5/volunteer-start/guide2/
+- https://reiclam.github.io/factory-5/volunteer-start/plans/
+- https://reiclam.github.io/factory-5/volunteer-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIアロマの相談室
+
+> AIアロマの相談室は、部屋に香りを取り入れたい人のために、アロマディフューザーと精油にかかる費用の仕組みを整理する専門メディアです。香水の定期購入の案内とは別に、空間に香らせる道具と精油に絞り、本体代だけでなく精油の消費ペースまで含めた年間総額と、香りの感じ方に個人差がある前提での買い方を示します。ペットや小さな子どもがいる家庭での注意も併せて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/aroma-diffuser-cost/
+- https://reiclam.github.io/factory-5/aroma-diffuser-cost/tool/
+- https://reiclam.github.io/factory-5/aroma-diffuser-cost/guide1/
+- https://reiclam.github.io/factory-5/aroma-diffuser-cost/guide2/
+- https://reiclam.github.io/factory-5/aroma-diffuser-cost/plans/
+- https://reiclam.github.io/factory-5/aroma-diffuser-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

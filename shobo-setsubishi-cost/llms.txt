@@ -1,0 +1,16 @@
+# AI消防設備士の相談室
+
+> AI消防設備士の相談室は、消防設備士を目指す人のために、受験料と対策費用の総額を計算する専門メディアです。甲種と乙種、扱う設備ごとの類に分かれ、仕事で必要な類を選ぶことが最初の判断になります。電気や配管の基礎知識で対策が変わるため、総額を先に把握することを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/shobo-setsubishi-cost/
+- https://reiclam.github.io/factory-5/shobo-setsubishi-cost/tool/
+- https://reiclam.github.io/factory-5/shobo-setsubishi-cost/guide1/
+- https://reiclam.github.io/factory-5/shobo-setsubishi-cost/guide2/
+- https://reiclam.github.io/factory-5/shobo-setsubishi-cost/plans/
+- https://reiclam.github.io/factory-5/shobo-setsubishi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

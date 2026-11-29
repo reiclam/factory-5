@@ -1,0 +1,16 @@
+# AI陶芸の相談室
+
+> 陶芸教室は月謝のほかに粘土代と焼成費が作品ごとに必要で、作る量で総額が変わります。このサイトは、通う頻度と作るペースから続ける総額を先に示し、体験教室から判断する順番を手伝う相談室です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/pottery-kyoshitsu/
+- https://reiclam.github.io/factory-5/pottery-kyoshitsu/tool/
+- https://reiclam.github.io/factory-5/pottery-kyoshitsu/guide1/
+- https://reiclam.github.io/factory-5/pottery-kyoshitsu/guide2/
+- https://reiclam.github.io/factory-5/pottery-kyoshitsu/plans/
+- https://reiclam.github.io/factory-5/pottery-kyoshitsu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI年賀状じまいの相談室
+
+> AI年賀状じまいの相談室は、毎年の年賀状の負担を感じている人のために、年賀状の印刷と郵送の総額と、やめる場合の進め方をまとめて計算する専門メディアです。続ける場合の総額と、丁寧に終える方法の両方を比べます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/nengajo-jimai/
+- https://reiclam.github.io/factory-5/nengajo-jimai/tool/
+- https://reiclam.github.io/factory-5/nengajo-jimai/guide1/
+- https://reiclam.github.io/factory-5/nengajo-jimai/guide2/
+- https://reiclam.github.io/factory-5/nengajo-jimai/plans/
+- https://reiclam.github.io/factory-5/nengajo-jimai/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

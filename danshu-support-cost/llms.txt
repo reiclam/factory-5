@@ -1,0 +1,16 @@
+# AI断酒サポートの相談室
+
+> AI断酒サポートの相談室は、お酒の量を減らしたい、やめたいと考える人のために、サポートにかかる費用と種類を整理する専門メディアです。禁煙外来のような医療の費用の案内とは別に、アプリや記録ツール、自助グループ、カウンセリングなど日常の支えになる仕組みに絞り、総額と続けやすさを示します。依存の程度によっては医療機関への相談が先になる場合もあり、その境目も併せて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/danshu-support-cost/
+- https://reiclam.github.io/factory-5/danshu-support-cost/tool/
+- https://reiclam.github.io/factory-5/danshu-support-cost/guide1/
+- https://reiclam.github.io/factory-5/danshu-support-cost/guide2/
+- https://reiclam.github.io/factory-5/danshu-support-cost/plans/
+- https://reiclam.github.io/factory-5/danshu-support-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

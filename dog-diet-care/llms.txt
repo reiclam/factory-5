@@ -1,0 +1,16 @@
+# AI犬の体重管理の相談室
+
+> AI犬の体重管理の相談室は、愛犬の太りすぎを指摘されたが何から始めるか分からない人のために、フードを変えるだけの構成・計測と運動を足す構成・病院と進める構成の3通りで総額を比べる専門メディアです。急な減量の危険も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/dog-diet-care/
+- https://reiclam.github.io/factory-5/dog-diet-care/tool/
+- https://reiclam.github.io/factory-5/dog-diet-care/guide1/
+- https://reiclam.github.io/factory-5/dog-diet-care/guide2/
+- https://reiclam.github.io/factory-5/dog-diet-care/plans/
+- https://reiclam.github.io/factory-5/dog-diet-care/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

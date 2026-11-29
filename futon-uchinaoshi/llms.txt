@@ -1,0 +1,16 @@
+# AI布団の打ち直し相談室
+
+> AI布団の打ち直し相談室は、押し入れで眠る綿布団を捨てるか活かすか迷う人のために、打ち直しの総額を枚数と仕上がりから計算する専門メディアです。新品を買う方が安い場合には、その結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/futon-uchinaoshi/
+- https://reiclam.github.io/factory-5/futon-uchinaoshi/tool/
+- https://reiclam.github.io/factory-5/futon-uchinaoshi/guide1/
+- https://reiclam.github.io/factory-5/futon-uchinaoshi/guide2/
+- https://reiclam.github.io/factory-5/futon-uchinaoshi/plans/
+- https://reiclam.github.io/factory-5/futon-uchinaoshi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

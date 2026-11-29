@@ -1,0 +1,16 @@
+# AI椅子の張替え相談室
+
+> AI椅子の張替え相談室は、座面が破れた食卓椅子や、へたったソファを前にした人のために、張替え修理の総額を脚数と生地から計算する専門メディアです。買い替えた方がよい場合には、その結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/isu-harikae/
+- https://reiclam.github.io/factory-5/isu-harikae/tool/
+- https://reiclam.github.io/factory-5/isu-harikae/guide1/
+- https://reiclam.github.io/factory-5/isu-harikae/guide2/
+- https://reiclam.github.io/factory-5/isu-harikae/plans/
+- https://reiclam.github.io/factory-5/isu-harikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

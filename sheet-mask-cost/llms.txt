@@ -1,0 +1,16 @@
+# AIシートマスクの相談室
+
+> AIシートマスクの相談室は、スキンケアにシートマスクを取り入れたい人のために、その費用と使い方を整理する専門メディアです。コスメの定期購入の案内とは別に、シートマスクだけに絞り、デイリー用の大容量パックと1枚売りの高価格帯の価格差、使う頻度の目安、化粧水など他のケアとの重なりまで含めた総額を示します。肌の状態によっては毎日使わない方がよい場合もあり、頻度の考え方も併せて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/sheet-mask-cost/
+- https://reiclam.github.io/factory-5/sheet-mask-cost/tool/
+- https://reiclam.github.io/factory-5/sheet-mask-cost/guide1/
+- https://reiclam.github.io/factory-5/sheet-mask-cost/guide2/
+- https://reiclam.github.io/factory-5/sheet-mask-cost/plans/
+- https://reiclam.github.io/factory-5/sheet-mask-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
