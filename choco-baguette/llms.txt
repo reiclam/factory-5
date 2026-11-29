@@ -1,0 +1,16 @@
+# AIチョコバゲットの相談室
+
+> AIチョコバゲットの相談室は、韓国のベーカリートレンドとして紹介されているチョコバゲット（초코바게트）を食べてみたい人のために、日本での現実的な手段を判定する専門メディアです。正直にお伝えすると、本場の商品そのものは日本での販売を現時点で確認できておらず、話題の根拠も紹介媒体が限られる段階です。買える場所が見つからずに探し回る人が出やすいテーマだからこそ、韓国旅行で買う・国内の韓国系ベーカリー通販で近いものを試す・自宅で再現する、という手段ごとに現実度と総額の目安を分け、買えないものを買えるように見せない案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/choco-baguette/
+- https://reiclam.github.io/factory-5/choco-baguette/tool/
+- https://reiclam.github.io/factory-5/choco-baguette/guide1/
+- https://reiclam.github.io/factory-5/choco-baguette/guide2/
+- https://reiclam.github.io/factory-5/choco-baguette/plans/
+- https://reiclam.github.io/factory-5/choco-baguette/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

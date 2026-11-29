@@ -1,0 +1,16 @@
+# AI凍らせグミの相談室
+
+> AI凍らせグミの相談室は、韓国で広がった「グミを冷凍して食べる」食べ方（얼먹젤리）を試したい人のために、グミの種類ごとの向き不向きと失敗しない凍らせ方を整理する専門メディアです。日本ではまだ専門の情報がほぼなく、どのグミを選べばいいか、どれくらい凍らせればいいかが、売り手にも聞けない素朴な疑問のまま残っています。パリッと割れてからもちっと戻る食感が出る種類と、固くなりすぎて失敗する種類は分かれるため、まとめ買いをする前に少量で比べる順番と、構成ごとの総額の目安を示します。向かない種類は向かないと正直に出し、試さない判断も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-5/frozen-gummy/
+- https://reiclam.github.io/factory-5/frozen-gummy/tool/
+- https://reiclam.github.io/factory-5/frozen-gummy/guide1/
+- https://reiclam.github.io/factory-5/frozen-gummy/guide2/
+- https://reiclam.github.io/factory-5/frozen-gummy/plans/
+- https://reiclam.github.io/factory-5/frozen-gummy/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
