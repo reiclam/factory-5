@@ -1,0 +1,126 @@
+:root{
+  --wine:#5d1220; --wine-d:#43101b; --ivory:#faf6ee; --paper:#fffdf8;
+  --ink:#2e2a26; --sub:#6f6455; --gold:#a8874f; --line:#ddd3c2; --greige:#efe8da;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans CJK JP",sans-serif;color:var(--ink);background:var(--ivory);line-height:1.85;font-size:16px}
+.serif{font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif CJK JP",serif}
+header.site{background:var(--ivory);border-bottom:1px solid var(--line);padding:14px 20px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+header.site .logo{font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif CJK JP",serif;font-size:21px;font-weight:700;color:var(--wine);text-decoration:none;letter-spacing:.06em}
+header.site .sub{font-size:10.5px;letter-spacing:.28em;color:var(--gold);font-weight:700}
+header.site nav{margin-left:auto;font-size:13px}
+header.site nav a{color:var(--ink);text-decoration:none;margin-left:16px}
+header.site nav a:hover{color:var(--wine);text-decoration:underline}
+main{max-width:1080px;margin:0 auto;padding:0 20px 72px}
+h1,h2,h3{font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif CJK JP",serif;line-height:1.45;color:var(--ink)}
+.kicker{font-size:11px;letter-spacing:.3em;color:var(--gold);font-weight:700;margin:0 0 10px}
+section.blk{margin-top:64px}
+section.blk>h2{font-size:27px;margin:0 0 8px}
+section.blk>.lead{color:var(--sub);margin:0 0 22px;max-width:720px}
+a{color:var(--wine)}
+
+/* HERO */
+.hero{position:relative;margin:0 -20px;min-height:88vh;display:flex;align-items:flex-end;background-size:cover;background-position:center}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,246,238,.18) 0%,rgba(250,246,238,.55) 52%,rgba(250,246,238,.97) 88%)}
+.hero .inner{position:relative;width:100%;max-width:1080px;margin:0 auto;padding:120px 20px 44px}
+.hero .crown{font-size:11px;letter-spacing:.34em;color:var(--wine);font-weight:700;margin:0 0 14px}
+.hero h1{font-size:44px;margin:0 0 14px;color:var(--wine-d);letter-spacing:.02em}
+.hero .promise{font-size:19px;margin:0 0 26px;color:var(--ink);font-weight:600}
+.hero .cta{display:inline-block;background:var(--wine);color:var(--ivory);text-decoration:none;padding:17px 38px;font-size:17px;font-weight:700;letter-spacing:.06em;border:1px solid var(--wine)}
+.hero .cta:hover{background:var(--wine-d)}
+.hero .note{font-size:12.5px;color:var(--sub);margin:14px 0 0}
+
+/* 判定カード（4種・優劣なし） */
+.verdicts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.vcard{border:1px solid var(--line);border-top:3px solid var(--wine);background:var(--paper);padding:20px 18px}
+.vcard h3{font-size:20px;margin:0 0 8px;color:var(--wine-d)}
+.vcard p{margin:0;font-size:13.5px;color:var(--sub)}
+
+/* カテゴリータイル */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.tile{position:relative;display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--paper)}
+.tile .ph{height:190px;background-size:cover;background-position:center}
+.tile .tx{padding:18px 20px 20px}
+.tile .tx h3{font-size:21px;margin:0 0 6px;color:var(--wine-d)}
+.tile .tx p{margin:0;font-size:13.5px;color:var(--sub)}
+.tile .tx .go{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--wine)}
+
+/* シナリオボタン */
+.axis{margin:0 0 26px}
+.axis h3{font-size:17px;margin:0 0 4px}
+.axis .hint{font-size:13px;color:var(--sub);margin:0 0 10px}
+.scns{display:flex;flex-wrap:wrap;gap:10px}
+button.scn{font-family:inherit;font-size:15px;padding:12px 18px;background:var(--paper);border:1.5px solid var(--wine);color:var(--wine-d);cursor:pointer;border-radius:0}
+button.scn:hover{background:var(--greige)}
+button.scn.on{background:var(--wine);color:var(--ivory)}
+button.judge{display:block;width:100%;max-width:520px;margin:8px auto 0;padding:17px;background:var(--wine);color:var(--ivory);border:1px solid var(--wine);font-family:inherit;font-size:17px;font-weight:700;letter-spacing:.06em;cursor:pointer;border-radius:0}
+button.judge:hover{background:var(--wine-d)}
+.jmsg{font-size:13.5px;color:var(--wine);text-align:center;min-height:1.6em;margin:10px 0 0}
+
+/* 判定結果 */
+.answer{border:2px solid var(--wine);background:var(--paper);padding:30px 28px;margin-top:8px}
+.answer .who{font-size:12px;letter-spacing:.22em;color:var(--gold);font-weight:700;margin:0 0 8px}
+.answer .big{font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif CJK JP",serif;font-size:34px;font-weight:700;color:var(--wine-d);margin:0 0 6px;line-height:1.4}
+.answer .one{font-size:16.5px;margin:0 0 18px}
+.answer h4{font-size:14px;letter-spacing:.14em;color:var(--wine);margin:18px 0 8px}
+.answer ul{margin:0;padding-left:1.3em}
+.answer li{margin:5px 0}
+.answer .caution{font-size:13px;color:var(--sub);margin-top:16px}
+
+/* 候補カード */
+.cands{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cand{border:1px solid var(--line);background:var(--paper);padding:20px 18px}
+.cand h3{font-size:18px;margin:0 0 8px;color:var(--wine-d)}
+.cand p{margin:0;font-size:13.5px;color:var(--sub)}
+.cand a{font-size:13.5px;font-weight:700}
+
+/* 出口・FAQ */
+.exitbox{border:1px solid var(--line);background:var(--greige);padding:26px 28px}
+.exitbox h3{font-size:20px;margin:0 0 10px;color:var(--wine-d)}
+.faq{border-top:1px solid var(--line);margin-top:8px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 4px}
+.faq summary{font-weight:700;cursor:pointer;font-size:15.5px}
+.faq p{margin:8px 0 2px;color:#4a4238}
+
+/* 静的代表判定 */
+.sample{border:1px solid var(--line);background:var(--paper);padding:24px 26px;margin:0 0 16px}
+.sample .tag{font-size:11.5px;letter-spacing:.18em;color:var(--gold);font-weight:700;margin:0 0 6px}
+.sample h3{font-size:20px;margin:0 0 6px;color:var(--wine-d)}
+.sample p{margin:0 0 8px}
+.sample ul{margin:6px 0 0;padding-left:1.3em}
+.sample li{margin:4px 0;font-size:14.5px}
+
+.promise-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.promise-list .p{border-top:3px solid var(--gold);background:var(--paper);padding:18px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.promise-list .p h3{font-size:17px;margin:0 0 6px;color:var(--wine-d)}
+.promise-list .p p{margin:0;font-size:13.5px;color:var(--sub)}
+
+.rel{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.rel li{border:1px solid var(--line);background:var(--paper);padding:14px 18px}
+.rel a{font-weight:700;text-decoration:none}
+.rel span{display:block;font-size:13px;color:var(--sub)}
+
+footer.site{background:var(--wine-d);color:#e9e0cf;margin-top:80px}
+footer.site .fin{max-width:1080px;margin:0 auto;padding:44px 20px 52px}
+footer.site .flogo{font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif CJK JP",serif;font-size:19px;color:var(--ivory);letter-spacing:.06em}
+footer.site p{font-size:12.5px;line-height:1.9;color:#cfc3ab}
+footer.site a{color:#e9d9ae}
+footer.site .pr{border:1px solid #7a5c3e;padding:14px 16px;margin:20px 0}
+.breadcrumb{font-size:12.5px;color:var(--sub);margin:18px 0 0}
+.breadcrumb a{color:var(--sub)}
+
+@media (max-width:760px){
+  .hero{min-height:92vh}
+  .hero h1{font-size:34px}
+  .hero .promise{font-size:16.5px}
+  .hero .cta{display:block;text-align:center}
+  .verdicts{grid-template-columns:repeat(2,1fr)}
+  .tiles{grid-template-columns:1fr}
+  .cands{grid-template-columns:1fr}
+  .promise-list{grid-template-columns:1fr}
+  .rel{grid-template-columns:1fr}
+  .answer .big{font-size:27px}
+  section.blk>h2{font-size:23px}
+  header.site nav{margin-left:0}
+}
