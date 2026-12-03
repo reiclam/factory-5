@@ -19,6 +19,11 @@ table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #
 .tile span{display:block;font-weight:400;font-size:13px;color:#555;margin-top:6px}
 .answer{border:2px solid #4c5a6b;padding:18px 20px;margin:16px 0}
 .answer .big{font-size:30px;font-weight:900;color:#4c5a6b}
+.promise{border:2px solid #4c5a6b;padding:18px 20px;margin:16px 0}
+.promise .big{font-size:25px;font-weight:900;line-height:1.45}
+.sheet{border:2px solid #333;padding:20px;margin:16px 0}
+.sheet table td{height:70px;vertical-align:top}
+@media print{header,footer,.noprint{display:none}.sheet{border:2px solid #000}}
 select,input{font-size:16px;padding:10px;border:1px solid #bbb;width:100%;margin:4px 0;background:#fff}
 footer{max-width:880px;margin:30px auto;padding:20px;font-size:13px;color:#555;border-top:1px solid #ddd}
 h1{font-size:28px;line-height:1.4}h2{font-size:21px;margin-top:32px}
