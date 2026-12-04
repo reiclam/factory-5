@@ -9,7 +9,10 @@ main{max-width:880px;margin:0 auto;padding:24px 20px}
 .card{border:1px solid #ddd;border-left:4px solid #4c5a6b;padding:16px 20px;margin:14px 0;background:#fff}
 .note{border:1px solid #e5cf8a;background:#fffbe8;padding:14px 18px;font-size:14px;margin:14px 0}
 table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #ccc;padding:8px 10px;text-align:left;font-size:15px}th{background:#f2f2f2}
-.src{font-size:12px;color:#666}
+.src{font-size:12px;color:#666;overflow-wrap:anywhere}
+.evwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.evtable{table-layout:fixed;min-width:660px}
+.evtable th,.evtable td{overflow-wrap:anywhere;vertical-align:top}
 .btn{display:inline-block;background:#4c5a6b;color:#fff;font-weight:900;padding:12px 24px;text-decoration:none}
 .btn2{display:inline-block;background:#4c5a6b;color:#fff;font-weight:900;padding:10px 20px;border:none;cursor:pointer;font-size:16px}
 .scn{display:inline-block;border:2px solid #4c5a6b;color:#4c5a6b;background:#fff;font-weight:800;padding:8px 16px;margin:4px 6px 4px 0;cursor:pointer;font-size:15px}
