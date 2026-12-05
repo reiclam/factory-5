@@ -23,3 +23,4 @@ select,input{font-size:16px;padding:10px;border:1px solid #bbb;width:100%;margin
 footer{max-width:880px;margin:30px auto;padding:20px;font-size:13px;color:#555;border-top:1px solid #ddd}
 h1{font-size:28px;line-height:1.4}h2{font-size:21px;margin-top:32px}
 @media(max-width:600px){.power{font-size:32px}.answer .big{font-size:24px}}
+.promise{border:2px solid #8a6d3b;padding:18px 20px;margin:16px 0}.promise .big{font-size:25px;font-weight:900;line-height:1.45}
