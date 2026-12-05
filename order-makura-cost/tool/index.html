@@ -9,20 +9,23 @@ function helped(a,e){try{var p={site:'order-makura-cost',action_type:a};for(var 
 <header><a class="logo" href="../index.html">AIオーダー枕の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">高さの合わせ方</a><a href="../guide2/index.html">買った後の条件</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
 <h1>枕の買い替え総額計算</h1>
 <p>自分の買い方に近いボタンを押すと、枕にかかる総額の目安が切り替わります。</p>
-<div class="answer"><div>まず答え（既製品で合わせるの場合）</div><div class="big" id="total">総額の目安 20,000円</div><div id="detail">高さ調整ができる既製品の枕 9,000円 ＋ 枕カバーと洗い替え一式 6,000円 ＋ 店舗での高さ計測のみの相談 5,000円</div><div id="snote" style="margin-top:8px">高さ調整ができる既製品にカバー一式を加えた構成です。</div></div>
-<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div class="answer"><div>まず答え（既製品で合わせるの場合）</div><div class="big" id="total">総額は条件で決まります</div><div id="detail">高さ調整ができる既製品の枕 ＋ 枕カバーと洗い替え一式 ＋ 店舗での高さ計測のみの相談<div style="margin-top:8px">金額は、公式情報と見積もりで確認してください。出典を示せない金額は表示していません。</div></div><div id="snote" style="margin-top:8px">高さ調整ができる既製品にカバー一式を加えた構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件で総額を左右する項目が切り替わります。入力は不要です。</p>
 <div id="scns"><button class="scn" data-tags="kisei" data-note="高さ調整ができる既製品にカバー一式を加えた構成です。">既製品で合わせる</button><button class="scn" data-tags="order" data-note="計測して作る枕にカバー一式を加えた構成です。調整の機会込みの前提です。">オーダーメイドで作る</button></div>
 <h2>内訳の単価（目安）</h2>
-<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>高さ調整ができる既製品の枕</td><td>9,000円</td><td>中の素材の量で高さを変えられるタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>計測して作るオーダーメイド枕（調整付き）</td><td>33,000円</td><td>店舗で計測し、購入後の調整が付くタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>枕カバーと洗い替え一式</td><td>6,000円</td><td>衛生面で必要になるカバーの買い替え分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>店舗での高さ計測のみの相談</td><td>5,000円</td><td>購入せず計測結果だけを知る場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
-<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
-<script>var ITEMS=[{"name": "高さ調整ができる既製品の枕", "price": 9000, "tags": ["kisei"]}, {"name": "計測して作るオーダーメイド枕（調整付き）", "price": 33000, "tags": ["order"]}, {"name": "枕カバーと洗い替え一式", "price": 6000, "tags": ["kisei", "order"]}, {"name": "店舗での高さ計測のみの相談", "price": 5000, "tags": ["kisei"]}];
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>高さ調整ができる既製品の枕</td><td>公式情報で確認</td><td>中の素材の量で高さを変えられるタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>計測して作るオーダーメイド枕（調整付き）</td><td>公式情報で確認</td><td>店舗で計測し、購入後の調整が付くタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>枕カバーと洗い替え一式</td><td>公式情報で確認</td><td>衛生面で必要になるカバーの買い替え分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>店舗での高さ計測のみの相談</td><td>公式情報で確認</td><td>購入せず計測結果だけを知る場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。出典を示せる項目だけ金額を表示し、示せない項目は金額を表示していません。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "高さ調整ができる既製品の枕", "price": null, "tags": ["kisei"]}, {"name": "計測して作るオーダーメイド枕（調整付き）", "price": null, "tags": ["order"]}, {"name": "枕カバーと洗い替え一式", "price": null, "tags": ["kisei", "order"]}, {"name": "店舗での高さ計測のみの相談", "price": null, "tags": ["kisei"]}];
 function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
-var total=sel.reduce(function(s,i){return s+i.price},0);
+var unknown=sel.some(function(i){return i.price===null});
+if(unknown){document.getElementById('total').textContent='総額は条件で決まります';
+document.getElementById('detail').innerHTML=(sel.map(function(i){return esc(i.name)}).join(' ＋ ')||'該当項目なし')+'<div style="margin-top:8px">金額は、公式情報と見積もりで確認してください。出典を示せない金額は表示していません。</div>';}
+else{var total=sel.reduce(function(s,i){return s+i.price},0);
 document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
-document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';}
 document.getElementById('snote').textContent=note||'';
 helped('calc_completed',{scenario:tags.join('+')});}
 function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
 var btns=document.querySelectorAll('#scns .scn');
 btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
-if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script><div class="note"><strong>この計算・比較の前提と限界</strong><br>この道具が出すのは、公開情報と相場の目安から計算した目安です。あなたの実物や契約の条件を調べた結果ではありません。最終確認は、公式情報と見積もりでお願いします。</div><div class="note"><strong>困ったときの公的な相談窓口</strong><br>消費者ホットライン <strong>188</strong>（局番なし・全国共通）に電話すると、最寄りの消費生活センターにつながります。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフ（無条件の解約）ができます。不安をあおられて、その場で契約しそうになったときも、まず188に相談してください。</div></main><footer><p><strong>AIオーダー枕の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script><div class="note"><strong>この計算・比較の前提と限界</strong><br>この道具が出すのは、公開情報と条件の考え方から整理した目安です。出典を示せない金額は表示していません。あなたの実物や契約の条件を調べた結果ではありません。最終確認は、公式情報と見積もりでお願いします。</div><div class="note"><strong>困ったときの公的な相談窓口</strong><br>消費者ホットライン <strong>188</strong>（局番なし・全国共通）に電話すると、最寄りの消費生活センターにつながります。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフ（無条件の解約）ができます。不安をあおられて、その場で契約しそうになったときも、まず188に相談してください。</div></main><footer><p><strong>AIオーダー枕の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は目安です。出典を示せる数値には出典を併記し、示せない数値は金額として表示していません。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

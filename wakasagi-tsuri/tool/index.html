@@ -9,20 +9,23 @@ function helped(a,e){try{var p={site:'wakasagi-tsuri',action_type:a};for(var k i
 <header><a class="logo" href="../index.html">AIワカサギ釣りの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">道具の内訳</a><a href="../guide2/index.html">釣り場選び</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
 <h1>ワカサギ釣りの開始総額計算</h1>
 <p>始め方に近いボタンを選ぶと、釣り場料金まで入れた総額の目安が切り替わります。</p>
-<div class="answer"><div>まず答え（レンタルで1回釣るの場合）</div><div class="big" id="total">総額の目安 8,000円</div><div id="detail">ドーム船の利用料とレンタル一式（1回分を想定） 8,000円</div><div id="snote" style="margin-top:8px">最小の体験形</div></div>
-<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div class="answer"><div>まず答え（レンタルで1回釣るの場合）</div><div class="big" id="total">総額は条件で決まります</div><div id="detail">ドーム船の利用料とレンタル一式（1回分を想定）<div style="margin-top:8px">金額は、公式情報と見積もりで確認してください。出典を示せない金額は表示していません。</div></div><div id="snote" style="margin-top:8px">最小の体験形</div></div>
+<p>条件に近いボタンを押すと、その条件で総額を左右する項目が切り替わります。入力は不要です。</p>
 <div id="scns"><button class="scn" data-tags="a" data-note="最小の体験形">レンタルで1回釣る</button><button class="scn" data-tags="a,b" data-note="自分の道具の形">手巻きの道具を買う</button><button class="scn" data-tags="a,b,c" data-note="本格化の形">電動リールまでそろえる</button><button class="scn" data-tags="a,b,c,d" data-note="全項目を合わせた上限の形">防寒まで新調する全部入り</button></div>
 <h2>内訳の単価（目安）</h2>
-<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>ドーム船の利用料とレンタル一式（1回分を想定）</td><td>8,000円</td><td>買わずに釣る分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>自分の竿と手巻きリールのセット</td><td>12,000円</td><td>道具を持つ分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>電動リールと穂先2本</td><td>28,000円</td><td>深場に対応する分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>防寒着と防寒靴のセット</td><td>20,000円</td><td>安全のための分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
-<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
-<script>var ITEMS=[{"name": "ドーム船の利用料とレンタル一式（1回分を想定）", "price": 8000, "tags": ["a", "b", "c", "d"]}, {"name": "自分の竿と手巻きリールのセット", "price": 12000, "tags": ["b", "c", "d"]}, {"name": "電動リールと穂先2本", "price": 28000, "tags": ["c", "d"]}, {"name": "防寒着と防寒靴のセット", "price": 20000, "tags": ["d"]}];
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>ドーム船の利用料とレンタル一式（1回分を想定）</td><td>公式情報で確認</td><td>買わずに釣る分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>自分の竿と手巻きリールのセット</td><td>公式情報で確認</td><td>道具を持つ分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>電動リールと穂先2本</td><td>公式情報で確認</td><td>深場に対応する分</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>防寒着と防寒靴のセット</td><td>公式情報で確認</td><td>安全のための分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。出典を示せる項目だけ金額を表示し、示せない項目は金額を表示していません。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "ドーム船の利用料とレンタル一式（1回分を想定）", "price": null, "tags": ["a", "b", "c", "d"]}, {"name": "自分の竿と手巻きリールのセット", "price": null, "tags": ["b", "c", "d"]}, {"name": "電動リールと穂先2本", "price": null, "tags": ["c", "d"]}, {"name": "防寒着と防寒靴のセット", "price": null, "tags": ["d"]}];
 function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
-var total=sel.reduce(function(s,i){return s+i.price},0);
+var unknown=sel.some(function(i){return i.price===null});
+if(unknown){document.getElementById('total').textContent='総額は条件で決まります';
+document.getElementById('detail').innerHTML=(sel.map(function(i){return esc(i.name)}).join(' ＋ ')||'該当項目なし')+'<div style="margin-top:8px">金額は、公式情報と見積もりで確認してください。出典を示せない金額は表示していません。</div>';}
+else{var total=sel.reduce(function(s,i){return s+i.price},0);
 document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
-document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';}
 document.getElementById('snote').textContent=note||'';
 helped('calc_completed',{scenario:tags.join('+')});}
 function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
 var btns=document.querySelectorAll('#scns .scn');
 btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
-if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script><div class="note"><strong>この計算・比較の前提と限界</strong><br>この道具が出すのは、公開情報と相場の目安から計算した目安です。あなたの実物や契約の条件を調べた結果ではありません。最終確認は、公式情報と見積もりでお願いします。</div><div class="note"><strong>困ったときの公的な相談窓口</strong><br>消費者ホットライン <strong>188</strong>（局番なし・全国共通）に電話すると、最寄りの消費生活センターにつながります。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフ（無条件の解約）ができます。不安をあおられて、その場で契約しそうになったときも、まず188に相談してください。</div></main><footer><p><strong>AIワカサギ釣りの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script><div class="note"><strong>この計算・比較の前提と限界</strong><br>この道具が出すのは、公開情報と条件の考え方から整理した目安です。出典を示せない金額は表示していません。あなたの実物や契約の条件を調べた結果ではありません。最終確認は、公式情報と見積もりでお願いします。</div><div class="note"><strong>困ったときの公的な相談窓口</strong><br>消費者ホットライン <strong>188</strong>（局番なし・全国共通）に電話すると、最寄りの消費生活センターにつながります。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフ（無条件の解約）ができます。不安をあおられて、その場で契約しそうになったときも、まず188に相談してください。</div></main><footer><p><strong>AIワカサギ釣りの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は目安です。出典を示せる数値には出典を併記し、示せない数値は金額として表示していません。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

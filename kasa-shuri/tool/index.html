@@ -9,20 +9,23 @@ function helped(a,e){try{var p={site:'kasa-shuri',action_type:a};for(var k in e)
 <header><a class="logo" href="../index.html">AI傘の修理相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">費用ガイド</a><a href="../guide2/index.html">境目ガイド</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
 <h1>傘の修理費計算</h1>
 <p>壊れた場所に近いボタンを押すと、修理費の目安が切り替わります。</p>
-<div class="answer"><div>まず答え（骨1本の修理だけの場合）</div><div class="big" id="total">総額の目安 2,500円</div><div id="detail">骨の修理（折れた骨1本の交換） 2,500円</div><div id="snote" style="margin-top:8px">折れた骨の交換だけの最小の構成です。</div></div>
-<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div class="answer"><div>まず答え（骨1本の修理だけの場合）</div><div class="big" id="total">総額は条件で決まります</div><div id="detail">骨の修理（折れた骨1本の交換）<div style="margin-top:8px">金額は、公式情報と見積もりで確認してください。出典を示せない金額は表示していません。</div></div><div id="snote" style="margin-top:8px">折れた骨の交換だけの最小の構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件で総額を左右する項目が切り替わります。入力は不要です。</p>
 <div id="scns"><button class="scn" data-tags="a" data-note="折れた骨の交換だけの最小の構成です。">骨1本の修理だけ</button><button class="scn" data-tags="b" data-note="部品交換と生地の補修、撥水加工を加えた構成です。">部品と生地の補修まで</button><button class="scn" data-tags="c" data-note="張り替えと開閉部の修理まで含めた構成です。生地を張り替える場合は従来の生地の補修と撥水加工は行わないため、含めていません。">生地の張り替えまでフルで（補修は含まない）</button></div>
 <h2>内訳の単価（目安）</h2>
-<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>骨の修理（折れた骨1本の交換）</td><td>2,500円</td><td>親骨の折れを交換して直す基本の修理</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>部品の交換（手元・留め具など）</td><td>2,000円</td><td>持ち手やバンドなどの小さな部品の交換</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>生地の補修と撥水加工</td><td>3,500円</td><td>小さな破れの補修と撥水の回復</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>生地の張り替え（骨組みはそのまま）</td><td>9,000円</td><td>生地全体を新しい物に仕立て直す作業</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>中棒と開閉部の修理</td><td>5,000円</td><td>開閉の動作に関わる中心部の修理</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
-<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
-<script>var ITEMS=[{"name": "骨の修理（折れた骨1本の交換）", "price": 2500, "tags": ["a", "b", "c"]}, {"name": "部品の交換（手元・留め具など）", "price": 2000, "tags": ["b", "c"]}, {"name": "生地の補修と撥水加工", "price": 3500, "tags": ["b"]}, {"name": "生地の張り替え（骨組みはそのまま）", "price": 9000, "tags": ["c"]}, {"name": "中棒と開閉部の修理", "price": 5000, "tags": ["c"]}];
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>骨の修理（折れた骨1本の交換）</td><td>公式情報で確認</td><td>親骨の折れを交換して直す基本の修理</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>部品の交換（手元・留め具など）</td><td>公式情報で確認</td><td>持ち手やバンドなどの小さな部品の交換</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>生地の補修と撥水加工</td><td>公式情報で確認</td><td>小さな破れの補修と撥水の回復</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>生地の張り替え（骨組みはそのまま）</td><td>公式情報で確認</td><td>生地全体を新しい物に仕立て直す作業</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>中棒と開閉部の修理</td><td>公式情報で確認</td><td>開閉の動作に関わる中心部の修理</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。出典を示せる項目だけ金額を表示し、示せない項目は金額を表示していません。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "骨の修理（折れた骨1本の交換）", "price": null, "tags": ["a", "b", "c"]}, {"name": "部品の交換（手元・留め具など）", "price": null, "tags": ["b", "c"]}, {"name": "生地の補修と撥水加工", "price": null, "tags": ["b"]}, {"name": "生地の張り替え（骨組みはそのまま）", "price": null, "tags": ["c"]}, {"name": "中棒と開閉部の修理", "price": null, "tags": ["c"]}];
 function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
-var total=sel.reduce(function(s,i){return s+i.price},0);
+var unknown=sel.some(function(i){return i.price===null});
+if(unknown){document.getElementById('total').textContent='総額は条件で決まります';
+document.getElementById('detail').innerHTML=(sel.map(function(i){return esc(i.name)}).join(' ＋ ')||'該当項目なし')+'<div style="margin-top:8px">金額は、公式情報と見積もりで確認してください。出典を示せない金額は表示していません。</div>';}
+else{var total=sel.reduce(function(s,i){return s+i.price},0);
 document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
-document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';}
 document.getElementById('snote').textContent=note||'';
 helped('calc_completed',{scenario:tags.join('+')});}
 function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
 var btns=document.querySelectorAll('#scns .scn');
 btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
-if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script><div class="note"><strong>この計算・比較の前提と限界</strong><br>この道具が出すのは、公開情報と相場の目安から計算した目安です。あなたの実物や契約の条件を調べた結果ではありません。最終確認は、公式情報と見積もりでお願いします。</div><div class="note"><strong>困ったときの公的な相談窓口</strong><br>消費者ホットライン <strong>188</strong>（局番なし・全国共通）に電話すると、最寄りの消費生活センターにつながります。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフ（無条件の解約）ができます。不安をあおられて、その場で契約しそうになったときも、まず188に相談してください。</div></main><footer><p><strong>AI傘の修理相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script><div class="note"><strong>この計算・比較の前提と限界</strong><br>この道具が出すのは、公開情報と条件の考え方から整理した目安です。出典を示せない金額は表示していません。あなたの実物や契約の条件を調べた結果ではありません。最終確認は、公式情報と見積もりでお願いします。</div><div class="note"><strong>困ったときの公的な相談窓口</strong><br>消費者ホットライン <strong>188</strong>（局番なし・全国共通）に電話すると、最寄りの消費生活センターにつながります。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフ（無条件の解約）ができます。不安をあおられて、その場で契約しそうになったときも、まず188に相談してください。</div></main><footer><p><strong>AI傘の修理相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は目安です。出典を示せる数値には出典を併記し、示せない数値は金額として表示していません。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

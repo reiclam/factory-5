@@ -9,20 +9,23 @@ function helped(a,e){try{var p={site:'fashion-wig-cost',action_type:a};for(var k
 <header><a class="logo" href="../index.html">AIウィッグの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">素材の違い</a><a href="../guide2/index.html">試着と色合わせ</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
 <h1>ウィッグの総額計算</h1>
 <p>自分の使い方に近いボタンを押すと、ウィッグにかかる総額の目安が切り替わります。ケア用品まで含めた計算です。</p>
-<div class="answer"><div>まず答え（部分ウィッグでカバーするの場合）</div><div class="big" id="total">総額の目安 22,000円</div><div id="detail">部分ウィッグ（人工毛・分け目のカバー） 15,000円 ＋ ケア用品とスタンド一式 7,000円</div><div id="snote" style="margin-top:8px">部分ウィッグにケア用品を加えた構成です。</div></div>
-<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div class="answer"><div>まず答え（部分ウィッグでカバーするの場合）</div><div class="big" id="total">総額は条件で決まります</div><div id="detail">部分ウィッグ（人工毛・分け目のカバー） ＋ ケア用品とスタンド一式<div style="margin-top:8px">金額は、公式情報と見積もりで確認してください。出典を示せない金額は表示していません。</div></div><div id="snote" style="margin-top:8px">部分ウィッグにケア用品を加えた構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件で総額を左右する項目が切り替わります。入力は不要です。</p>
 <div id="scns"><button class="scn" data-tags="part" data-note="部分ウィッグにケア用品を加えた構成です。">部分ウィッグでカバーする</button><button class="scn" data-tags="full-jinko" data-note="人工毛のフルウィッグにケア用品を加えた構成です。">人工毛のフルウィッグにする</button><button class="scn" data-tags="full-jinmo" data-note="人毛のフルウィッグにケア用品を加えた構成です。総額が最も大きくなります。">人毛のフルウィッグにする</button></div>
 <h2>内訳の単価（目安）</h2>
-<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>部分ウィッグ（人工毛・分け目のカバー）</td><td>15,000円</td><td>気になる部分だけを補うタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>フルウィッグ（人工毛）</td><td>18,000円</td><td>全体を変える人工毛タイプ。部分とは用途の入れ替え</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>フルウィッグ（人毛）</td><td>88,000円</td><td>自然さを優先する人毛タイプ。他とは入れ替えの関係</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>ケア用品とスタンド一式</td><td>7,000円</td><td>専用シャンプーや保管用スタンドの初期分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
-<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
-<script>var ITEMS=[{"name": "部分ウィッグ（人工毛・分け目のカバー）", "price": 15000, "tags": ["part"]}, {"name": "フルウィッグ（人工毛）", "price": 18000, "tags": ["full-jinko"]}, {"name": "フルウィッグ（人毛）", "price": 88000, "tags": ["full-jinmo"]}, {"name": "ケア用品とスタンド一式", "price": 7000, "tags": ["part", "full-jinko", "full-jinmo"]}];
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>部分ウィッグ（人工毛・分け目のカバー）</td><td>公式情報で確認</td><td>気になる部分だけを補うタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>フルウィッグ（人工毛）</td><td>公式情報で確認</td><td>全体を変える人工毛タイプ。部分とは用途の入れ替え</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>フルウィッグ（人毛）</td><td>公式情報で確認</td><td>自然さを優先する人毛タイプ。他とは入れ替えの関係</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>ケア用品とスタンド一式</td><td>公式情報で確認</td><td>専用シャンプーや保管用スタンドの初期分</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。出典を示せる項目だけ金額を表示し、示せない項目は金額を表示していません。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "部分ウィッグ（人工毛・分け目のカバー）", "price": null, "tags": ["part"]}, {"name": "フルウィッグ（人工毛）", "price": null, "tags": ["full-jinko"]}, {"name": "フルウィッグ（人毛）", "price": null, "tags": ["full-jinmo"]}, {"name": "ケア用品とスタンド一式", "price": null, "tags": ["part", "full-jinko", "full-jinmo"]}];
 function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
-var total=sel.reduce(function(s,i){return s+i.price},0);
+var unknown=sel.some(function(i){return i.price===null});
+if(unknown){document.getElementById('total').textContent='総額は条件で決まります';
+document.getElementById('detail').innerHTML=(sel.map(function(i){return esc(i.name)}).join(' ＋ ')||'該当項目なし')+'<div style="margin-top:8px">金額は、公式情報と見積もりで確認してください。出典を示せない金額は表示していません。</div>';}
+else{var total=sel.reduce(function(s,i){return s+i.price},0);
 document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
-document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';}
 document.getElementById('snote').textContent=note||'';
 helped('calc_completed',{scenario:tags.join('+')});}
 function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
 var btns=document.querySelectorAll('#scns .scn');
 btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
-if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script><div class="note"><strong>この計算・比較の前提と限界</strong><br>この道具が出すのは、公開情報と相場の目安から計算した目安です。あなたの実物や契約の条件を調べた結果ではありません。最終確認は、公式情報と見積もりでお願いします。</div><div class="note"><strong>困ったときの公的な相談窓口</strong><br>消費者ホットライン <strong>188</strong>（局番なし・全国共通）に電話すると、最寄りの消費生活センターにつながります。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフ（無条件の解約）ができます。不安をあおられて、その場で契約しそうになったときも、まず188に相談してください。</div></main><footer><p><strong>AIウィッグの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script><div class="note"><strong>この計算・比較の前提と限界</strong><br>この道具が出すのは、公開情報と条件の考え方から整理した目安です。出典を示せない金額は表示していません。あなたの実物や契約の条件を調べた結果ではありません。最終確認は、公式情報と見積もりでお願いします。</div><div class="note"><strong>困ったときの公的な相談窓口</strong><br>消費者ホットライン <strong>188</strong>（局番なし・全国共通）に電話すると、最寄りの消費生活センターにつながります。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフ（無条件の解約）ができます。不安をあおられて、その場で契約しそうになったときも、まず188に相談してください。</div></main><footer><p><strong>AIウィッグの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は目安です。出典を示せる数値には出典を併記し、示せない数値は金額として表示していません。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

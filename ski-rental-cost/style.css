@@ -9,7 +9,10 @@ main{max-width:880px;margin:0 auto;padding:24px 20px}
 .card{border:1px solid #ddd;border-left:4px solid #4a6fa5;padding:16px 20px;margin:14px 0;background:#fff}
 .note{border:1px solid #e5cf8a;background:#fffbe8;padding:14px 18px;font-size:14px;margin:14px 0}
 table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #ccc;padding:8px 10px;text-align:left;font-size:15px}th{background:#f2f2f2}
-.src{font-size:12px;color:#666}
+.src{font-size:12px;color:#666;overflow-wrap:anywhere}
+.evwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.evtable{table-layout:fixed;min-width:660px}
+.evtable th,.evtable td{overflow-wrap:anywhere;vertical-align:top}
 .btn{display:inline-block;background:#4a6fa5;color:#fff;font-weight:900;padding:12px 24px;text-decoration:none}
 .btn2{display:inline-block;background:#4a6fa5;color:#fff;font-weight:900;padding:10px 20px;border:none;cursor:pointer;font-size:16px}
 .scn{display:inline-block;border:2px solid #4a6fa5;color:#4a6fa5;background:#fff;font-weight:800;padding:8px 16px;margin:4px 6px 4px 0;cursor:pointer;font-size:15px}
@@ -19,8 +22,12 @@ table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #
 .tile span{display:block;font-weight:400;font-size:13px;color:#555;margin-top:6px}
 .answer{border:2px solid #4a6fa5;padding:18px 20px;margin:16px 0}
 .answer .big{font-size:30px;font-weight:900;color:#4a6fa5}
+.promise{border:2px solid #4a6fa5;padding:18px 20px;margin:16px 0}
+.promise .big{font-size:25px;font-weight:900;line-height:1.45}
+.sheet{border:2px solid #333;padding:20px;margin:16px 0}
+.sheet table td{height:70px;vertical-align:top}
+@media print{header,footer,.noprint{display:none}.sheet{border:2px solid #000}}
 select,input{font-size:16px;padding:10px;border:1px solid #bbb;width:100%;margin:4px 0;background:#fff}
 footer{max-width:880px;margin:30px auto;padding:20px;font-size:13px;color:#555;border-top:1px solid #ddd}
 h1{font-size:28px;line-height:1.4}h2{font-size:21px;margin-top:32px}
 @media(max-width:600px){.power{font-size:32px}.answer .big{font-size:24px}}
-.promise{border:2px solid #4a6fa5;padding:18px 20px;margin:16px 0}.promise .big{font-size:25px;font-weight:900;line-height:1.45}
